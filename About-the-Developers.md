@@ -1,5 +1,4 @@
-## <u>About</u>
-### Raja Srikar Karthik Chinta
+## Raja Srikar Karthik Chinta
 I'm Karthik from Hyderabad,India. I graduated in Computer science from Sri Chandrashekarendhra vishwa maha vidhyalaya in May 2015.
 I worked in cognizant for 2 years as a programmer analyst and played an important role in designing Content Management system to maintain projects which follow agile SDLC.
 
