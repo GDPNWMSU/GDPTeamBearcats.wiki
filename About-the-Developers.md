@@ -7,3 +7,10 @@
 3. <b><u>Interests</u>:</b> I'm intrested in upgrading my programing skills depending upon the pace of industry. <br>  I follow many open source forums which help in upgrading ourself. <br>
 4. www.crskarthik.tk
 ---
+
+## Sangeetha Detne <br> 
+####  I'm sangeetha Detne from Hyderabad, India. <br> I have done my undergraduation from Bhoj reddy engineering college for women in 2016 and continued working for accenture as GIS engineer. <br>  
+1. <b>Github:</b> sangeethadetne <br> 
+2. <b>Github profile:</b> https://github.com/sangeethadetne <br> 
+3. <b>Interests:</b> I'm interested in learning cloud technologies.
+---
