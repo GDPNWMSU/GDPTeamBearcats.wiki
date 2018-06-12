@@ -30,7 +30,7 @@
 ---
 ## Aditya Jytohiswaroop Malireddy <br> 
 ####  I am Aditya Malireddy from Kakinada, India. <br> I have completed my undergraduation from JNTU Kakinada. <br>  
-#### I worked for Infosys Technologies for 3 years as a Senior Systems Enginer.
+#### I worked for Infosys Technologies for 3 years as a Senior Systems Engineer.
 
 1. <b>Github:</b> S530860 <br> 
 2. <b>Github profile:</b> https://github.com/S530860 <br> 
