@@ -19,3 +19,10 @@
 2. <b>Github profile:</b> https://github.com/phanivardhan1 <br> 
 3. <b>Interests:</b> I'm interested in learning  programming .
 ---
+
+## Pravalika Kawali <br> 
+####  I am Pravalika Kawali from Hyderabad, India. <br> I have done my Bachelors Degree in Bharath Institute of Science & Technology for Women in 2012. <br>  
+#### I have worked in Accenture for 3.5 years as a Quality analyst and 1.8 years as SEO analyst for two companies.
+1. <b>Github:</b> PravalikaKawali <br> 
+2. <b>Github profile:</b> https://github.com/PravalikaKawali <br> 
+3. <b>Interests:</b> I'm interested in developing programming and analytical skills.
