@@ -26,3 +26,12 @@
 1. <b>Github:</b> PravalikaKawali <br> 
 2. <b>Github profile:</b> https://github.com/PravalikaKawali <br> 
 3. <b>Interests:</b> I'm interested in developing programming and analytical skills.
+
+---
+## Aditya Jytohiswaroop Malireddy <br> 
+####  I am Aditya Malireddy from Kakinada, India. <br> I have completed my undergrduation from JNTU Kakinada. <br>  
+#### I worked for Infosys Technologies for 3 years as a Senior Systems Enginer.
+
+1. <b>Github:</b> S530860 <br> 
+2. <b>Github profile:</b> https://github.com/S530860 <br> 
+3. <b>Interests:</b> I'm interested in learning Data Analytics.
