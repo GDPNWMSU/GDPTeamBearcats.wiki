@@ -16,6 +16,6 @@
 ## Phanivardhan Gurram <br> 
 ####  I'm Phanivardhan GUrram from Hyderabad, India. <br> I completed my undergraduation from Mallareddy engineering college in 2016 a <br>  
 1. <b>Github:</b> Phanivardhan Gurram <br> 
-2. <b>Github profile:</b> <br> 
-3. <b>Interests:</b> I'm interested in learning cloud technologies.
+2. <b>Github profile:</b> https://github.com/phanivardhan1 <br> 
+3. <b>Interests:</b> I'm interested in learning  programming .
 ---
