@@ -9,6 +9,8 @@ _This is a GDP-1 project repository with team of five people._
 ***
 <b>Information regarding Developer </b>
 
+https://github.com/crskarthik/GDPTeamBearcats/wiki/About-the-Developers
+
 ***
 <b>Project Wiki Links:</b>
 
