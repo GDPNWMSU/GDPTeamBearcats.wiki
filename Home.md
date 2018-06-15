@@ -7,6 +7,9 @@ _This is a GDP-1 project repository with team of five people._
 ### Pravalika Kawali
 ### Sangeetha Detne
 ***
+Problem statement: https://github.com/crskarthik/GDPTeamBearcats/wiki/Problem-Statement
+***
+***
 ![Bearcats](https://github.com/crskarthik/TeamBearcats/blob/master/Images/bearcat.jpg)
 ***
 
