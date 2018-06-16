@@ -13,6 +13,8 @@ Advisors can flag students depending on their performance. There are 15 categori
 
 So when the client is generating reporting to analyze they are getting the data that is not required for them.
 For Example, a student who has taken the appointment and canceled are not shown in a row this is increasing the workload for them.
-Moreover, the reports are more comprehensive and tough to analyze.
+Moreover, the reports are more comprehensive and tough to analyze. 
 
+Security is very important for any sensitive data. Proper security measures should be taken as this project is handling huge reporting data. 
+In order to avoid security breaches and keep the collected data safe. 
 
