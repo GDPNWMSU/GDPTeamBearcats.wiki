@@ -1,6 +1,6 @@
 # Current Problem
 
-The project with which we are dealing is related to NW Success 360 (Starfish solutions).
+The project which we are dealing is related to NW Success 360 (Starfish solutions).
 
 ***
 
@@ -12,7 +12,7 @@ Advisors can flag students depending on their performance. There are 15 categori
 
 ***
 
-When the client is generating reports to analyze, unnecessary data is being generated for which client needs to invest more time to analyze the data. For Example, when a student scheduled an appointment and canceled it, there should be one record showing whole scheduling & cancelation but instead, it is generating two different records which in turn makes the clients spend more time to segregate the information and analyze the data.
+When the client is generating reports to analyze, unnecessary data is being generated for which client needs to invest more time to analyze the data. For Example, when a student scheduled an appointment and canceled it, there should be one record showing whole scheduling & cancelation but instead, it is generating two different records which in turn making client to spend more time to segregate the information and analyze the data.
 Moreover, the reports are more comprehensive and tough to analyze. 
 
 Security is very important for any sensitive data. In order to avoid security breaches and to keep the collected data safe, Proper security measures should be taken.
