@@ -16,5 +16,5 @@ For Example, a student who has taken the appointment and canceled are not shown 
 Moreover, the reports are more comprehensive and tough to analyze. 
 
 Security is very important for any sensitive data. Proper security measures should be taken as this project is handling huge reporting data. 
-In order to avoid security breaches and keep the collected data safe. 
+In order to avoid security breaches and to keep the collected data safe. 
 
