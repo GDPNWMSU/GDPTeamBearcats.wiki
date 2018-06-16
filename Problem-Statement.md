@@ -5,7 +5,7 @@ The project which we are dealing with the NW Success 360 (Starfish solutions).
 ***
 
 ## Students:
-As students would be scheduled/cancel appointments by looking into the website for the available hours of the advisors.
+As students would be scheduledling/cancelling appointments by looking into the website for the available hours of the advisors.
 ## Advisors:
 Advisors can flag students depending on their performance. There are 15 categories of flags, that an advisor can choose either to inform other faculty or to raise a kudo Flag for student outstanding performance.
 
