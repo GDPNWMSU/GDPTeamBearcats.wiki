@@ -20,7 +20,7 @@ https://github.com/GDPNWMSU/GDPTeamBearcats/wiki/About-the-Developers
 4.Usecases : https://github.com/GDPNWMSU/GDPTeamBearcats/wiki/Use-Cases <br/>
 5.Client Meetings: https://github.com/GDPNWMSU/GDPTeamBearcats/wiki/Client-Meetings <br/>
 ***
-![Bearcats](https://github.com/GDPNWMSU/TeamBearcats/blob/master/Images/bearcat.jpg)
+![Bearcats](https://github.com/GDPNWMSU/GDPTeamBearcats/blob/master/Images/bearcat.jpg)
 ***
 
 
