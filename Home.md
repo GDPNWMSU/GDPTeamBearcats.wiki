@@ -18,7 +18,7 @@ https://github.com/crskarthik/GDPTeamBearcats/wiki/About-the-Developers
 2.Functional requirements: https://github.com/crskarthik/GDPTeamBearcats/wiki/Functional-Requirements-List <br/>
 3.Project charter: https://github.com/crskarthik/GDPTeamBearcats/wiki/Project-Charter <br/>
 4.Usecases : https://github.com/crskarthik/GDPTeamBearcats/wiki/Use-Cases <br/>
-5.Client Meetings: 
+5.Client Meetings: https://github.com/crskarthik/GDPTeamBearcats/wiki/Client-Meetings <br/>
 ***
 ![Bearcats](https://github.com/crskarthik/TeamBearcats/blob/master/Images/bearcat.jpg)
 ***
