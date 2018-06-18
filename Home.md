@@ -14,11 +14,11 @@ https://github.com/crskarthik/GDPTeamBearcats/wiki/About-the-Developers
 ***
 <b>Project Wiki Links:</b>
 
-1.Problem statement: https://github.com/crskarthik/GDPTeamBearcats/wiki/Problem-Statement <br/>
-2.Functional requirements: https://github.com/crskarthik/GDPTeamBearcats/wiki/Functional-Requirements-List <br/>
-3.Project charter: https://github.com/crskarthik/GDPTeamBearcats/wiki/Project-Charter <br/>
-4.Usecases : https://github.com/crskarthik/GDPTeamBearcats/wiki/Use-Cases <br/>
-5.Client Meetings: https://github.com/crskarthik/GDPTeamBearcats/wiki/Client-Meetings <br/>
+1.Problem statement: https://github.com/GDPNWMSU/GDPTeamBearcats/wiki/Problem-Statement <br/>
+2.Functional requirements: https://github.com/GDPNWMSU/GDPTeamBearcats/wiki/Functional-Requirements-List <br/>
+3.Project charter: https://github.com/GDPNWMSU/GDPTeamBearcats/wiki/Project-Charter <br/>
+4.Usecases : https://github.com/GDPNWMSU/GDPTeamBearcats/wiki/Use-Cases <br/>
+5.Client Meetings: https://github.com/GDPNWMSU/GDPTeamBearcats/wiki/Client-Meetings <br/>
 ***
 ![Bearcats](https://github.com/crskarthik/TeamBearcats/blob/master/Images/bearcat.jpg)
 ***
