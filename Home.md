@@ -9,7 +9,7 @@ _This is a GDP-1 project repository with team of five people._
 ***
 <b>Information regarding Developer </b>
 
-https://github.com/crskarthik/GDPTeamBearcats/wiki/About-the-Developers
+https://github.com/GDPNWMSU/GDPTeamBearcats/wiki/About-the-Developers
 
 ***
 <b>Project Wiki Links:</b>
@@ -20,7 +20,7 @@ https://github.com/crskarthik/GDPTeamBearcats/wiki/About-the-Developers
 4.Usecases : https://github.com/GDPNWMSU/GDPTeamBearcats/wiki/Use-Cases <br/>
 5.Client Meetings: https://github.com/GDPNWMSU/GDPTeamBearcats/wiki/Client-Meetings <br/>
 ***
-![Bearcats](https://github.com/crskarthik/TeamBearcats/blob/master/Images/bearcat.jpg)
+![Bearcats](https://github.com/GDPNWMSU/TeamBearcats/blob/master/Images/bearcat.jpg)
 ***
 
 
