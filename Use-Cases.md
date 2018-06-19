@@ -12,8 +12,7 @@ Description: Student success center staff should provide their username and pass
 Actor: Student Success Center staff <br/>
 Preconditions: User should have an existing account to log in. <br/>
 Normal Course:
-1. The user should provide their unique username/id. <br/>
-2. The user should provide their password. <br/>
-3. The user should click on submit button. <br/>
-4. The system validates the credentials provided by the user. <br/>
-5. The user is logged in and directed to the home page. <br/>
+1. The user should provide their unique username/id and password. <br/>
+2. The user should click on submit button. <br/>
+3. The system validates the credentials provided by the user. <br/>
+4. The user is logged in and directed to the home page. <br/>
