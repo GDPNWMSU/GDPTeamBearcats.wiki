@@ -19,6 +19,7 @@ https://github.com/GDPNWMSU/GDPTeamBearcats/wiki/About-the-Developers
 3.Project charter: https://github.com/GDPNWMSU/GDPTeamBearcats/wiki/Project-Charter <br/>
 4.Usecases : https://github.com/GDPNWMSU/GDPTeamBearcats/wiki/Use-Cases <br/>
 5.Client Meetings: https://github.com/GDPNWMSU/GDPTeamBearcats/wiki/Client-Meetings <br/>
+6.Functional Requirements: 
 ***
 ![Bearcats](https://github.com/GDPNWMSU/GDPTeamBearcats/blob/master/Images/bearcat.jpg)
 ***
