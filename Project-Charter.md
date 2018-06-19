@@ -1,8 +1,8 @@
-Project Title: Student Success Center Reporting Application
+**Project Title:** Student Success Center Reporting Application
 
-Project Start Date: June 11, 2018
+**Project Start Date:** June 11, 2018
 
-Project Client: Leslie Chandler (lchand@nwmissouri.edu)
+**Project Client:** Leslie Chandler (lchand@nwmissouri.edu)
 
 
 ## # 1.Brief summary of the problem (shorter than your problem statement):
