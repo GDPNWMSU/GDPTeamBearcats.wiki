@@ -11,9 +11,8 @@ This project is related to NW success 360 which is throwing some issues in gener
 
 ## # 2.Motivation for solving the problem (how will this improve the client's workflow?)
 
-Currently, Starfish application is generating multiple reports which doesnot meet the triple contrainst(scope, time, cost)
-It is difficult to analyze the data as the application is pulling unnecessary data like cancelling the appointment after booking an appoinment. This can be discarded by the tool or can be filtered but this is not supporting by the Starfish application.
-It requires more manual effort to filter all such unwanted data which are not required for the client. Client is investing more amount of budget for this reporting generating tool which in turn not not meeting the satisfactory level to the client.
+Currently, Starfish application is generating multiple reports which doesn't meet the triple constraint(scope, time, cost).It is difficult to analyze the data as the application is pulling unnecessary data like canceling the appointment after booking an appointment. This unwanted reporting data can be discarded by the tool or can be filtered, but this is not supporting by the Starfish application.
+It requires more manual effort to filter all such unwanted data which are not required for the client. Client is investing more amount of budget for this report generating tool which in turn not meeting the satisfactory level to the client.
 
 This work flow can be improved with the [Functional Requirements](https://github.com/GDPNWMSU/GDPTeamBearcats/wiki/Functional-Requirements-List)
 
