@@ -1,10 +1,10 @@
 <h1>Team Meeting-1</h1>
 
-**Date:** 06/18/2018, 7 PM - 8 PM
+**Date:** 06/21/2018,  1:30PM - 3 PM
 
-**Place:** Library
+**Place:** B.D.Owens Library.
 
-**Members Attended:** Raja Srikar Karthik Chinta, Aditya Jytohiswaroop Malireddy, PhaniVardhan Gurram, Pravalika Kawali, Sangeetha Detne
+**Members Attended:** Raja Srikar Karthik Chinta, Aditya Jytohiswaroop Malireddy, PhaniVardhan Gurram, Pravalika Kawali, Sangeetha Detne,Leslie Chandler.
 
 **About:**
 
