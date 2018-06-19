@@ -17,3 +17,4 @@ It requires more manual effort to filter all such unwanted data which are not re
 This work flow can be improved with the [Functional Requirements](https://github.com/GDPNWMSU/GDPTeamBearcats/wiki/Functional-Requirements-List)
 
 ## # 3.A brief rundown of the required functionality (or a link to your functional requirements document)
+Link to the functionality requirements: https://github.com/GDPNWMSU/GDPTeamBearcats/wiki/Functional-Requirements-List
