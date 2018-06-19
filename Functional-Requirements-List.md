@@ -6,5 +6,5 @@
 * Homepage for SSC staff and GA contains a dashboard with two options: Upload data and Generate reports.
 * SSC staff and GA's must able to generate reports but cannot able to manage user accounts.
 <hr>
-<b>Admin Account management</b><br>
-* Admin must able to make other staff members as admin's, manage users
+<b>Admin Account management</b><hr>
+* Admin must able to make other staff members as admin's, manage users.
