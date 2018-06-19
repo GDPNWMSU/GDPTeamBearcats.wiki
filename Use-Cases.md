@@ -15,4 +15,4 @@ Normal Course:
 1. The user should provide their unique username/id and password. <br/>
 2. The user should click on submit button. <br/>
 3. The system validates the credentials provided by the user. <br/>
-4. The user is logged in and directed to the home page. <br/>
+4. The user is logged into the account if the credentials are correct or else an error message will be displayed. <br/>
