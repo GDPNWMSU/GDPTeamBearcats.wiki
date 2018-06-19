@@ -15,11 +15,11 @@ https://github.com/GDPNWMSU/GDPTeamBearcats/wiki/About-the-Developers
 <b>Project Wiki Links:</b>
 
 1.Problem statement: https://github.com/GDPNWMSU/GDPTeamBearcats/wiki/Problem-Statement <br/>
-2.Functional requirements: https://github.com/GDPNWMSU/GDPTeamBearcats/wiki/Functional-Requirements-List <br/>
+2.Functional requirements List : https://github.com/GDPNWMSU/GDPTeamBearcats/wiki/Functional-Requirements-List <br/>
 3.Project charter: https://github.com/GDPNWMSU/GDPTeamBearcats/wiki/Project-Charter <br/>
 4.Usecases : https://github.com/GDPNWMSU/GDPTeamBearcats/wiki/Use-Cases <br/>
-5.Client Meetings: https://github.com/GDPNWMSU/GDPTeamBearcats/wiki/Client-Meetings <br/>
-6.Functional Requirements: 
+5.Client Meetings: https://github.com/GDPNWMSU/GDPTeamBearcats/wiki/Client-Meetings <br/> 
+6.List of prototypes:
 ***
 ![Bearcats](https://github.com/GDPNWMSU/GDPTeamBearcats/blob/master/Images/bearcat.jpg)
 ***
