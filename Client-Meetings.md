@@ -1,7 +1,17 @@
 <h1>Team Meeting-1</h1>
-* Send request for the team meeting to our client Chandler, Leslie. <br>
-* Got response from Chandler. <br>
-* Team has decided to meet on Thursday afternoon and discuss about the progress that has been made and what has to be done.
 
+**Date:** 06/18/2018, 7 PM - 8 PM
+
+**Place:** Library
+
+**Members Attended:** Raja Srikar Karthik Chinta, Aditya Jytohiswaroop Malireddy, PhaniVardhan Gurram, Pravalika Kawali, Sangeetha Detne
+
+**About:**
+
+* What should be done in the project.
+* How to start the process.
+* Listed the questions for the client that we need to ask.
+* When should we have the next meeting.
+ 
  
  
