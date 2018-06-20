@@ -1,5 +1,6 @@
 **Project Title:** Student Success Center Reporting Application
 
+
 **Project Start Date:** June 11, 2018
 
 **Project Client:** Leslie Chandler (lchand@nwmissouri.edu)
