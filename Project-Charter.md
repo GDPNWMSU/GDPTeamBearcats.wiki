@@ -4,13 +4,11 @@
 
 **Project Start Date:** June 11, 2018
 
-**Project Goal:** To help the client by improving the current system so, that it generates efficient reports to for them  analyze.
+**Project Goal:** To help the client by improving the current system so, that it generates efficient reports to for them analyze.
 
 **Project Scope:**
 
 **Team members:**
-
-
 
 
 ***
