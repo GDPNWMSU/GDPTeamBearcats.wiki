@@ -1,5 +1,5 @@
 # Iteration 1:
-1. ## Performance
-1. ## Security
-1. ## Maintainability
-1. ## Reliability
+**1. ## Performance**
+**2. ## Security**
+**3. ## Maintainability**
+**4. ## Reliability**
