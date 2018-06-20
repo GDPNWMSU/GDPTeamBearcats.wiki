@@ -28,7 +28,22 @@ Normal Course:
 3. In the manage account page, admin can add a new user account, edit the details of the existing users and delete the existing user accounts. <br/>
 4. Admin can be able to view the updated user accounts and their information.
 
+
 # Use Case Scenario 3<br/>
+Use Case Name: Generate individual adviser reports <br/>
+Description: Student Success Center Admin or Staff should login to the account and generates reports from the system. Based on specific date or date range selection, they can pull specific adviser reports.  <br/>
+Actor: Student Success Center user <br/>
+Preconditions: The user must have a valid user name and password and required data should be present in the database on specific dates  <br/>
+Normal Course:
+1. User should login to the account <br/>
+2. Navigate to home page and click on generate report option </br>
+3. Select ‘Individual Adviser Report’ option from the drop-down list provided <br/>
+4. In the generate reports page, select a specific date (or) select “From date” and “To date” in the calendar displayed <br/>
+5. Provide the required adviser's ID  to generate the appointment report <br/>
+6. The specific report is generated and to save the report into the local system, select the required format  in which report is (Excel/PDF) needed<br/>
+Exceptions: If user entered incorrect adviser ID, then an error message is displayed to provide valid details.
+
+# Use Case Scenario 4<br/>
 Use Case Name: Exporting from online report <br/>
 Description: Student success center staff/admin login to their account and generate the reports. Once they generate the report, they can export the online report to excel, pdf or CSV file depending upon the requirement.  <br/>
 Actor: Student Success Center staff/admin <br/>
