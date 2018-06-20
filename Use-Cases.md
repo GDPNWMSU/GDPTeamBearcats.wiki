@@ -16,3 +16,14 @@ Normal Course:
 2. The user should click on submit button. <br/>
 3. The system validates the credentials provided by the user. <br/>
 4. The user is logged into the account if the credentials are correct or else an error message will be displayed. <br/>
+
+
+# Use Case Scenario 2 <br/>
+Use Case Name: Exporting the report <br/>
+Description: Student success center staff/admin log in to their account and generate the reports. Once they generate the report, they can export the online report to excel, pdf or CSV file depending upon the requirement.  <br/>
+Actor: Student Success Center staff/admin <br/>
+Preconditions: User should log in to the account and filter the required fields to generate the report. <br/>
+Normal Course:
+1. The user should log in to the account. <br/>
+2. The user should generate the report by filtering the required fields. <br/>
+3. Based on the requirement, the user can export the online report to excel, pdf or CSV file. <br/>
