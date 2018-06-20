@@ -19,8 +19,8 @@ Normal Course:
 
 
 # Use Case Scenario 2 <br/>
-Use Case Name: Exporting the report <br/>
-Description: Student success center staff/admin log in to their account and generate the reports. Once they generate the report, they can export the online report to excel, pdf or CSV file depending upon the requirement.  <br/>
+Use Case Name: Exporting from online report <br/>
+Description: Student success center staff/admin login to their account and generate the reports. Once they generate the report, they can export the online report to excel, pdf or CSV file depending upon the requirement.  <br/>
 Actor: Student Success Center staff/admin <br/>
 Preconditions: User should log in to the account and filter the required fields to generate the report. <br/>
 Normal Course:
