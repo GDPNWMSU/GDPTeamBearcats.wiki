@@ -1,7 +1,7 @@
 # Iteration 1:
 ## 1. Performance
 * Starfish application should be available 24x7 for users. 
-* There should not be any page loading delays which may cause inconvenience to users.
+* There should not be any page loading delays or page not found errors which may cause inconvenience to users.
 * Data requested by users shall be generated immediately. 
     
 ## 2. Security
