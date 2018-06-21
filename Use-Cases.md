@@ -64,3 +64,12 @@ Normal Course:
 3. After selecting the date Range the user can generate summary report by clicking on the generate summary option. <br/>
 4. user can save the report into the system by selecting the format.<br/> 
 5. user can log out off the account. <br/> 
+
+
+# Use Case Scenario 6<br/>
+Use Case Name: Generating Flags Reports <br/>
+Description:  <br/>
+Actor:  <br/>
+Preconditions: User should log in to the account.The date range that is in database should be provided. <br/>
+Normal Course:
+
