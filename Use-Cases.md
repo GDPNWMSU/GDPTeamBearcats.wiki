@@ -68,8 +68,14 @@ Normal Course:
 
 # Use Case Scenario 6<br/>
 Use Case Name: Generating Flags Reports <br/>
-Description:  <br/>
-Actor:  <br/>
-Preconditions: User should log in to the account.The date range that is in database should be provided. <br/>
+Description: Admin/staff members of the student success center must able to generate reports based on the flags raised. <br/>
+Actor: Student Success Center User/Admin <br/>
+Preconditions: User must log in to the account. The date range that is in the database should be provided.  <br/>
 Normal Course:
+1. The user must able to login into account. <br/>
+2. After validation,the user must able to select the "type of the flag" from the drop-down menu. <br/>
+3. Symultaneously the user has to specify date (or) "To date" and "From date",So that the reports related to that specific date can be generated. <br/>
+4. After selecting the option,the user must click on the generate report button to get the reports of the flag raised. <br/>
+5. And now, the user can able to save the reports in the required format. <br/>
+6. The user logs out from the account. <br/>
 
