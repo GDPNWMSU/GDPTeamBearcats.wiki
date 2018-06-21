@@ -62,4 +62,5 @@ Normal Course:
 1. The user should log in to the account. <br/>
 2. The user should select the from date and to date. <br/>
 3. After selecting the date Range the user can generate summary report by clicking on the generate summary option. <br/>
-4. user can log out off the account. <br/> 
+4. user can save the report into the system by selecting the format.<br/> 
+5. user can log out off the account. <br/> 
