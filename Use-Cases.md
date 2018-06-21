@@ -52,3 +52,14 @@ Normal Course:
 1. The user should log in to the account. <br/>
 2. The user should generate the report by filtering the required fields. <br/>
 3. Based on the requirement, the user can export the online report to excel, pdf or CSV file. <br/>
+
+# Use Case Scenario 5<br/>
+Use Case Name: Appointment summary report <br/>
+Description: Student success center staff/admin login to their account.The admin or the staff can generate a summary report that contains all the appointments scheduled and the appointments cancelled within a date range. <br/>
+Actor: Student Success Center staff/admin <br/>
+Preconditions: User should log in to the account.The date range that is in database should be provided <br/>
+Normal Course:
+1. The user should log in to the account. <br/>
+2. The user should select the from date and to date <br/>
+3. After selecting the date Range the user can generate summary report by clicking on the generate summary option. <br/>
+4. user can log out off the account. <br/> 
