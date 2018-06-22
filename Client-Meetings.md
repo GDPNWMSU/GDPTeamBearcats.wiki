@@ -20,9 +20,10 @@ We sent mail to the client and received a response stated that the meeting is at
 * who are the users of this project?
 
 **Meeting Minutes**<br/>
+<br/>
 **Title:** Generating Reports<br/>
-**Location:**B.D.Owens Library.<br/>
-**Members attended: **Raja Srikar Karthik Chinta, Aditya Jytohiswaroop Malireddy, PhaniVardhan Gurram, Pravalika Kawali, Sangeetha Detne, Leslie Chandler.<br/>
+**Location:** B.D.Owens Library.<br/>
+**Members attended:** Raja Srikar Karthik Chinta, Aditya Jytohiswaroop Malireddy, PhaniVardhan Gurram, Pravalika Kawali, Sangeetha Detne, Leslie Chandler.<br/>
 **Duration:** 1:30PM-3PM.<br/>
 **Agenda:** Gathering of the requirements from the client and walk-through of the existing application.<br/>
 
