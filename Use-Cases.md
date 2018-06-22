@@ -35,17 +35,17 @@ Normal Course:
 
 # Use Case Scenario 3<br/>
 Use Case Name: Generate individual adviser reports <br/>
-Description: Student Success Center Admin or Staff should login to the account and generates reports from the system. Based on specific date or date range selection, they can pull specific adviser reports.  <br/>
+Description: Student Success Center Admin or Staff should login to the account and generates reports from the system. Based on the specific date or date range selection, they can pull specific adviser reports.  <br/>
 Actor: Student Success Center user <br/>
-Preconditions: The user must have a valid user name and password and required data should be present in the database on specific dates  <br/>
+Preconditions: The user must have a valid username and password and required data should be present in the database on specific dates  <br/>
 Normal Course:
-1. User should login to the account <br/>
-2. Navigate to home page and click on generate report option </br>
+1. The user should log in to the account <br/>
+2. Navigate to the homepage and click on generate report option </br>
 3. Select ‘Individual Adviser Report’ option from the drop-down list provided <br/>
 4. In the generate reports page, select a specific date (or) select “From date” and “To date” in the calendar displayed <br/>
 5. Provide the required adviser's ID  to generate the appointment report <br/>
 6. The specific report is generated and to save the report into the local system, select the required format  in which report is (Excel/PDF) needed<br/>
-Exceptions: If user entered incorrect adviser ID, then an error message is displayed to provide valid details.
+Exceptions: If the user entered incorrect adviser ID, then an error message is displayed to provide valid details.
 
 # Use Case Scenario 4<br/>
 Use Case Name: Exporting from online report <br/>
@@ -59,13 +59,13 @@ Normal Course:
 
 # Use Case Scenario 5<br/>
 Use Case Name: Appointment summary report <br/>
-Description: Student success center staff/admin login to their account.The admin or the staff can generate a summary report that contains all the appointments scheduled and the appointments cancelled within a date range. <br/>
+Description: Student success center staff/admin login to their account. The admin or the staff can generate a summary report that contains all the appointments scheduled and the appointments canceled within a date range. <br/>
 Actor: Student Success Center staff/admin <br/>
-Preconditions: User should log in to the account.The date range that is in database should be provided. <br/>
+Preconditions: User should log in to the account. The date range that is in the database should be provided. <br/>
 Normal Course:
 1. The user should log in to the account. <br/>
 2. The user should select the from date and to date. <br/>
-3. After selecting the date Range the user can generate summary report by clicking on the generate summary option. <br/>
+3. After selecting the date Range the user can generate the summary report by clicking on the generate summary option. <br/>
 4. user can save the report into the system by selecting the format.<br/> 
 5. user can log out off the account. <br/> 
 
@@ -77,31 +77,36 @@ Actor: Student Success Center User/Admin <br/>
 Preconditions: User must log in to the account. The date range that is in the database should be provided.  <br/>
 Normal Course:
 1. The user must able to login into account. <br/>
-2. After validation,the user must able to select the "type of the flag" from the drop-down menu. <br/>
-3. Symultaneously the user has to specify date (or) "To date" and "From date",So that the reports related to that specific date can be generated. <br/>
-4. After selecting the option,the user must click on the generate report button to get the reports of the flag raised. <br/>
+2. After validation, the user must able to select the "type of the flag" from the drop-down menu. <br/>
+3. Simultaneously the user has to specify date (or) "To date" and "From date". So that the reports related to that specific date can be generated. <br/>
+4. After selecting the option, the user must click on the generate report button to get the reports of the flag raised. <br/>
 5. And now, the user can able to save the reports in the required format. <br/>
 6. The user logs out from the account. <br/>
 
 # Use Case Scenario 7<br/>
 Use Case Name: Import Notes Excel File <br/>
-Description: Student Success Center Admin/Staff imports the notes report excel data into database. Imported files are used to generate notes reports. <br/>
+Description: Student Success Center Admin/Staff imports the notes report excel data into the database. Imported files are used to generate notes reports. <br/>
 Actor: Student Success Center Admin/Staff <br/>
 Preconditions:  The user will login into the account through valid login credentials. <br/>
 Normal Course:
-1. The user will navigate to home page and selects upload data option to upload data files <br/>
+1. The user will navigate to the home page and selects upload data option to upload data files <br/>
 2. Select file type from the drop-down list provided </br>
-3. To upload, user should select at least one file type provided <br/>
-4. If user selects incorrect file then an error message is displayed to select correct file <br/>
+3. To upload, the user should select at least one file type provided <br/>
+4. If the user selects incorrect file then an error message is displayed to select correct file <br/>
 5. After correct file upload, uploaded excel file is saved into the database <br/>
-6. The uploaded file status will be updated by system to the user <br/>
+6. The uploaded file status will be updated by the system to the user <br/>
 
 # Use Case Scenario 8<br/>
 Use Case Name: Generate Notes Report <br/>
-Description:  <br/>
-Actor: <br/>
-Preconditions:   <br/>
-Normal Course:
-
+Description: Admin/staff members of the student success center must able to generate notes reports.<br/>
+Actor: Student Success Center Admin/Staff <br/>
+Preconditions: User must log-in to the account. The date range that is in the database should be provided. <br/>
+Normal Course:<br/>
+1. The user will select the generate report option.<br/>
+2. After choosing this option, the user must select "Notes Report" from the drop-down menu.<br/>
+3. Simultaneously the user has to specify Date (or) "To date" and "From date".So that the reports related to that specific date can be generated. <br/>
+4. After selecting, the user must click on the generate report button to get the reports of the notes.<br/>
+5. Now, the user can able to save the notes reports in the required format(Text, Excel format). <br/>
+6. The user logs out from the account.<br/>
 
 
