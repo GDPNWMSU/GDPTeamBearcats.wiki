@@ -7,3 +7,5 @@ Here is the list of proposed prototypes by Team Bearcats
 ![Import report success screen](https://github.com/GDPNWMSU/GDPTeamBearcats/blob/master/Prototypes/Import%20Report%20Success.png)
 ## Manage reports screen #4
 ![Prototype 01](https://github.com/GDPNWMSU/GDPTeamBearcats/blob/master/Prototypes/ManageReports01.png)
+## Generate reports screen #5
+
