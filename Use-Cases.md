@@ -109,4 +109,14 @@ Normal Course:<br/>
 5. Now, the user can able to save the notes reports in the required format(Text, Excel format). <br/>
 6. The user logs out from the account.<br/>
 
-
+# Use Case Scenario 9<br/>
+Use Case Name: Import flags excel files <br/>
+Description: Admin/staff members of the student success center must able to Flags report excel file data into database in order to view the records.<br/>
+Actor: Student Success Center Admin/Staff <br/>
+Preconditions: User must log-in to the account.  <br/>
+Normal Course:<br/>
+1. The user will select the upload optiobn to upload the files.<br/>
+2. After choosing this option, the user must select type of file "excel"from the drop-down menu.<br/>
+3. after uploading the excel file.The excel data is saved into the database <br/>
+4. The user gets an acknowledgement showing the data is saved in to the database.<br/>
+6. The user logs out from the account.<br/>
