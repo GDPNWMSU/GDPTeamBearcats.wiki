@@ -92,4 +92,12 @@ Normal Course:
 5. After correct file upload, uploaded excel file is saved into the database <br/>
 6. The uploaded file status will be updated by system to the user <br/>
 
+# Use Case Scenario 8<br/>
+Use Case Name: Generate Notes Report <br/>
+Description:  <br/>
+Actor: <br/>
+Preconditions:   <br/>
+Normal Course:
+
+
 
