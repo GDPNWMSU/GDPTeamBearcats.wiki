@@ -12,7 +12,13 @@
 * The system may allow admin to generate Graphs based on existing data and metrics.
 * The system may not be able to change existing data or source of report generation.
 
-## <b>3. Report Generation</b>
+## <b>3. Import Report Data into Application</b>
+* The system SHALL allow the user to import the report data into the application.
+* The system MUST allow the user to upload excel file to the application.
+* The system MAY allow the user to upload CSV file to the application.
+* The system MAY allow the user to filter the required columns in the application, once the report is uploaded.
+
+## <b>4. Report Generation</b>
 * The system shall allow the user to select columns that can be generated for the desired report.
 * The system may allow the user to copy content into a clipboard.
 * The system must allow the user to generate reports in .csv format.
