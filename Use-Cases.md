@@ -21,6 +21,17 @@ Normal Course:
 3. The system validates the credentials provided by the user. <br/>
 4. The user is logged into the account if the credentials are correct or else an error message will be displayed. <br/>
 
+# Use Case Scenario 2 <br/>
+Use Case Name: Password Reset<br/>
+Description: Student success center staff should provide their username and password to log in to the account. If the user forgets the password, the user can request for password change. <br/>
+Actor: Student Success Center staff/admin <br/>
+Preconditions: User should be a registered member. <br/>
+Normal Course:
+1. The user should provide their unique username/id and password. <br/>
+2. If the password provided by the user is wrong or if the user forgets the password, the system requests for an email id or phone number to send the link to reset the password.<br/>
+4. By clicking on the link provided, the user can reset the password by providing the old password and new password. <br/>
+5. The system updates and confirms the new password.
+
 # Use Case Scenario 3 <br/>
 Use Case Name: Manage User Profile <br/>
 Actor: Student Success Center admin <br/>
@@ -86,7 +97,6 @@ Normal Course:
 4. If the user selects incorrect file then an error message is displayed to select correct file <br/>
 5. After correct file upload, uploaded excel file is saved into the database <br/>
 6. The uploaded file status will be updated by the system to the user <br/>
-
 
 # Use Case Scenario 8<br/>
 Use Case Name: Import flags excel files <br/>
