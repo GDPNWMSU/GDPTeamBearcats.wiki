@@ -79,3 +79,17 @@ Normal Course:
 5. And now, the user can able to save the reports in the required format. <br/>
 6. The user logs out from the account. <br/>
 
+# Use Case Scenario 7<br/>
+Use Case Name: Import Notes Excel File <br/>
+Description: Student Success Center Admin/Staff imports the notes report excel data into database. Imported files are used to generate notes reports. <br/>
+Actor: Student Success Center Admin/Staff <br/>
+Preconditions:  The user will login into the account through valid login credentials. <br/>
+Normal Course:
+1. The user will navigate to home page and selects upload data option to upload data files <br/>
+2. Select file type from the drop-down list provided </br>
+3. To upload, user should select at least one file type provided <br/>
+4. If user selects incorrect file then an error message is displayed to select correct file <br/>
+5. After correct file upload, uploaded excel file is saved into the database <br/>
+6. The uploaded file status will be updated by system to the user <br/>
+
+
