@@ -21,7 +21,7 @@ Normal Course:
 3. The system validates the credentials provided by the user. <br/>
 4. The user is logged into the account if the credentials are correct or else an error message will be displayed. <br/>
 
-# Use Case Scenario 2 <br/>
+# Use Case Scenario 3 <br/>
 Use Case Name: Manage User Profile <br/>
 Actor: Student Success Center admin <br/>
 Description: Student Success Center admin can manage their own profile and can manage the user accounts. The admin can add new user accounts, edit the details and delete existing user accounts. Once the admin makes the necessary changes, the system updates the changes in the database file  <br/>
@@ -33,9 +33,9 @@ Normal Course:
 4. Admin can be able to view the updated user accounts and their information.
 
 
-# Use Case Scenario 3<br/>
+# Use Case Scenario 4 <br/>
 Use Case Name: Generate individual adviser reports <br/>
-Description: Student Success Center Admin or Staff should login to the account and generates reports from the system. Based on the specific date or date range selection, they can pull specific adviser reports.  <br/>
+Description: Student Success Center Admin or Staff should log in to the account and generates reports from the system. Based on the specific date or date range selection, they can pull specific adviser reports.  <br/>
 Actor: Student Success Center user <br/>
 Preconditions: The user must have a valid username and password and required data should be present in the database on specific dates  <br/>
 Normal Course:
@@ -47,15 +47,6 @@ Normal Course:
 6. The specific report is generated and to save the report into the local system, select the required format  in which report is (Excel/PDF) needed<br/>
 Exceptions: If the user entered incorrect adviser ID, then an error message is displayed to provide valid details.
 
-# Use Case Scenario 4<br/>
-Use Case Name: Exporting from online report <br/>
-Description: Student success center staff/admin login to their account and generate the reports. Once they generate the report, they can export the online report to excel, pdf or CSV file depending upon the requirement.  <br/>
-Actor: Student Success Center staff/admin <br/>
-Preconditions: User should log in to the account and filter the required fields to generate the report. <br/>
-Normal Course:
-1. The user should log in to the account. <br/>
-2. The user should generate the report by filtering the required fields. <br/>
-3. Based on the requirement, the user can export the online report to excel, pdf or CSV file. <br/>
 
 # Use Case Scenario 5<br/>
 Use Case Name: Appointment summary report <br/>
@@ -96,7 +87,20 @@ Normal Course:
 5. After correct file upload, uploaded excel file is saved into the database <br/>
 6. The uploaded file status will be updated by the system to the user <br/>
 
+
 # Use Case Scenario 8<br/>
+Use Case Name: Import flags excel files <br/>
+Description: Admin/staff members of the student success center must able to Flags report excel file data into the database in order to view the records.<br/>
+Actor: Student Success Center Admin/Staff <br/>
+Preconditions: User must log-in to the account.  <br/>
+Normal Course:<br/>
+1. The user will select the upload option to upload the files.<br/>
+2. After choosing this option, the user must select the type of file "excel" from the drop-down menu.<br/>
+3. after uploading the excel file. The excel data is saved into the database <br/>
+4. The user gets an acknowledgment showing the data is saved into the database.<br/>
+6. The user logs out from the account.<br/>
+
+# Use Case Scenario 9<br/>
 Use Case Name: Generate Notes Report <br/>
 Description: Admin/staff members of the student success center must able to generate notes reports.<br/>
 Actor: Student Success Center Admin/Staff <br/>
@@ -109,14 +113,12 @@ Normal Course:<br/>
 5. Now, the user can able to save the notes reports in the required format(Text, Excel format). <br/>
 6. The user logs out from the account.<br/>
 
-# Use Case Scenario 9<br/>
-Use Case Name: Import flags excel files <br/>
-Description: Admin/staff members of the student success center must able to Flags report excel file data into database in order to view the records.<br/>
-Actor: Student Success Center Admin/Staff <br/>
-Preconditions: User must log-in to the account.  <br/>
-Normal Course:<br/>
-1. The user will select the upload optiobn to upload the files.<br/>
-2. After choosing this option, the user must select type of file "excel"from the drop-down menu.<br/>
-3. after uploading the excel file.The excel data is saved into the database <br/>
-4. The user gets an acknowledgement showing the data is saved in to the database.<br/>
-6. The user logs out from the account.<br/>
+# Use Case Scenario 10<br/>
+Use Case Name: Exporting from online report <br/>
+Description: Student success center staff/admin login to their account and generate the reports. Once they generate the report, they can export the online report to excel, pdf or CSV file depending upon the requirement.  <br/>
+Actor: Student Success Center staff/admin <br/>
+Preconditions: User should log in to the account and filter the required fields to generate the report. <br/>
+Normal Course:
+1. The user should log in to the account. <br/>
+2. The user should generate the report by filtering the required fields. <br/>
+3. Based on the requirement, the user can export the online report to excel, pdf or CSV file. <br/>
