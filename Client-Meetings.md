@@ -19,7 +19,14 @@ We sent mail to the client and received a response stated that the meeting is at
 * What is the overall purpose of the product or project?
 * who are the users of this project?
 
+Meeting Minutes
+**Title:** Generating Reports
+**Location:**B.D.Owens Library.
+**Members attended: **Raja Srikar Karthik Chinta, Aditya Jytohiswaroop Malireddy, PhaniVardhan Gurram, Pravalika Kawali, Sangeetha Detne, Leslie Chandler.
+**Duration:** 1:30PM-3PM.
+**Agenda:** Gathering of the requirements from the client and walk-through of the existing application.
 
- 
- 
- 
+**Discussion and conclusion:**
+The client gave a  walk-through about the existing application and explained about the various reports that are generated using the existing application.
+
+The client is expecting an application that can generate reports which filters the activity reports, flags report and appointment reports. Also, we have requested the client to provide us the sample data which helps us in analyzing the scope and the client agreed to our request.  
