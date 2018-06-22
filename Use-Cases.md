@@ -6,6 +6,10 @@ What is the user expecting the output to be? <br/>
 
 Identify use cases for the project and write them.
 
+# Use Case Diagram
+
+![Use Case Diagram](https://github.com/GDPNWMSU/GDPTeamBearcats/blob/master/Images/Usecase.PNG)
+
 # Use Case Scenario 1 <br/>
 Use Case Name: Login <br/>
 Description: Student success center staff should provide their username and password to log in to the account. Once they click on submit button, the system validates the provided credentials and allows the users to the account if the information matches or else error message will be shown. <br/>
