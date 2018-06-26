@@ -24,3 +24,11 @@
 * The system MUST allow the user to generate reports in .csv format.
 * The system MAY allow the user to generate a report in .pdf format.
 * The system MAY allow the user to print reports from an application directly.
+
+# Iteration 2:
+## <b>5. Data filters based on user preferences</b>
+* The system SHALL allow the user to filter imported data.
+* The system MUST allow admin to filter data based on the date range (4 week, Midterm, Trimester and Annual) durations.
+* The system MUST allow the user (based on role classification) to generate reports by grouping students or faculty based on department or area of work or designation.
+* The system MUST allow the user to filter data for individual and adding specific fields such as meetings, how many notes student/faculty recorded.
+* The system MUST allow the user to get summarized report on Flags/Kudos.
