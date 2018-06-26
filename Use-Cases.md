@@ -59,6 +59,21 @@ Normal Course:
 6. The uploaded file status will be updated by the system to the user <br/>
 
 ## Use Case Scenario 5<br/>
+Use Case Name: Import activity excel files <br/>
+Description: Admin/staff members of the student success center imports the activity excel file into the database. Imported files are used for making individual advisory reports and summary reports.<br/>
+Actor: Student Success Center Admin/Staff <br/>
+Scope: In reporting application <br/>
+Level: Strategic level <br/>
+Preconditions: User must log-in to the account.  <br/>
+Normal Course:<br/>
+1. The user navigates to the home page and selects upload data option to upload data file.<br/>
+2. Select file type from the drop-down list provided in the upload page.</br>
+3. To upload, the user should select at least one file type provided. <br/>
+4. If the user selects an incorrect file, then an error message should be displayed to select correct file. <br/>
+5. Once the file is uploaded, the excel file is saved into the database. <br/>
+6. The uploaded file status will be updated by the system to the user and it is retrieved during reports generation. <br/>
+
+## Use Case Scenario 6<br/>
 Use Case Name: Import flags excel files <br/>
 Description: Admin/staff members of the student success center must able to Flags report excel file data into the database in order to view the records.<br/>
 Actor: Student Success Center Admin/Staff <br/>
@@ -72,7 +87,7 @@ Normal Course:<br/>
 4. The user gets an acknowledgment showing the data is saved into the database.<br/>
 6. The user logs out from the account.<br/>
 
-## Use Case Scenario 6 <br/>
+## Use Case Scenario 7<br/>
 Use Case Name: Generate individual adviser reports <br/>
 Description: Student Success Center Admin or Staff should log in to the account and generates reports from the system. Based on the specific date or date range selection, they can pull specific adviser reports.  <br/>
 Actor: Student Success Center user <br/>
@@ -88,8 +103,7 @@ Normal Course:
 6. The specific report is generated and to save the report into the local system, select the required format  in which report is (Excel/PDF) needed<br/>
 Exceptions: If the user entered incorrect adviser ID, then an error message is displayed to provide valid details.
 
-
-## Use Case Scenario 7<br/>
+## Use Case Scenario 8<br/>
 Use Case Name: Generate Appointment summary report <br/>
 Description: Student success center staff/admin login to their account. The admin or the staff can generate a summary report that contains all the appointments scheduled and the appointments canceled within a date range. <br/>
 Actor: Student Success Center staff/admin <br/>
@@ -103,8 +117,7 @@ Normal Course:
 4. user can save the report into the system by selecting the format.<br/> 
 5. user can log out off the account. <br/> 
 
-
-## Use Case Scenario 8<br/>
+## Use Case Scenario 9<br/>
 Use Case Name: Generating Flags Reports <br/>
 Description: Admin/staff members of the student success center must able to generate reports based on the flags raised. <br/>
 Actor: Student Success Center User/Admin <br/>
@@ -119,7 +132,7 @@ Normal Course:
 5. And now, the user can able to save the reports in the required format. <br/>
 6. The user logs out from the account. <br/>
 
-## Use Case Scenario 9<br/>
+## Use Case Scenario 10<br/>
 Use Case Name: Generate Notes Report <br/>
 Description: Admin/staff members of the student success center must able to generate notes reports.<br/>
 Actor: Student Success Center Admin/Staff <br/>
@@ -134,7 +147,7 @@ Normal Course:<br/>
 5. Now, the user can able to save the notes reports in the required format(Text, Excel format). <br/>
 6. The user logs out from the account.<br/>
 
-## Use Case Scenario 10<br/>
+## Use Case Scenario 11<br/>
 Use Case Name: Exporting from online report <br/>
 Description: Student success center staff/admin login to their account and generate the reports. Once they generate the report, they can export the online report to excel, pdf or CSV file depending upon the requirement.  <br/>
 Actor: Student Success Center staff/admin <br/>
