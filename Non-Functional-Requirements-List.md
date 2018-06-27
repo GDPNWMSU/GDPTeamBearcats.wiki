@@ -20,9 +20,13 @@
 
 
 **4.  Backup:**<br/>
-**5.  Code Re-usability**<br/>
-**6.  Availability**<br/>
-7.  Security<br/>
+**5.  Security**<br/>
+* The system should allow only the NW student centre staff members to access the website.
+* The data which is being accessed here is confidential so the system should only allow authorized users to access the data
+* The system shouldn't allow the staff members to edit the contents of the data
+
+**6.  Code Re-usability**<br/>
+**7.  Availability**<br/>
 8.  Platform Compatibility<br/>
 9.  Scalability<br/>
 10. Stability<br/>
