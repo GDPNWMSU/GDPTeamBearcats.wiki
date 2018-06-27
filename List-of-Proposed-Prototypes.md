@@ -1,4 +1,5 @@
 Here is the list of proposed prototypes by Team Bearcats
+# User Interface Prototypes
 ## Home Screen Screen #1
 ![Home screen](https://github.com/GDPNWMSU/GDPTeamBearcats/blob/master/Prototypes/Home%20screen.png)
 ## Import Report screen #2
@@ -8,4 +9,8 @@ Here is the list of proposed prototypes by Team Bearcats
 ## Manage reports screen #4
 ![Prototype 01](https://github.com/GDPNWMSU/GDPTeamBearcats/blob/master/Prototypes/ManageReports01.png)
 
+***
 
+# Functional prototypes
+## Parsing uploaded excel sheets. <br/>
+1. [Excel Parser](https://github.com/GDPNWMSU/GDPTeamBearcats/blob/master/src/Excel_Parser.php)
