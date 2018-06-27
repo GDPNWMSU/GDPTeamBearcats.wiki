@@ -1,6 +1,8 @@
 # Use Case Diagram:
 
-![Use Case Diagram](https://github.com/GDPNWMSU/GDPTeamBearcats/blob/master/Images/Use-Case.PNG)
+![Use Case Diagram]
+
+
 
 # Use Case Scenarios:
 
