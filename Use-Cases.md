@@ -1,6 +1,6 @@
 # Use Case Diagram:
 
-![Use Case Diagram]
+![Use Case Diagram](https://github.com/GDPNWMSU/GDPTeamBearcats/blob/master/Images/usecasediagram.PNG)
 
 
 
