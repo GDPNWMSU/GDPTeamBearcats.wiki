@@ -21,4 +21,6 @@ Link to the functionality requirements: https://github.com/GDPNWMSU/GDPTeamBearc
 
 **Team members:**
 
+https://github.com/GDPNWMSU/GDPTeamBearcats/blob/master/Images/usecase_diagram.PNG
+
 ![Roles/Responsibilities](https://github.com/GDPNWMSU/GDPTeamBearcats/blob/master/Images/position.PNG)
