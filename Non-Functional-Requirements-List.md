@@ -2,14 +2,24 @@
 
 **Some of non-functional requirements are listed below:**
 
-*  Availability<br/>
-*  Backup<br/>
-*  Code Re-usability<br/>
-*  Cultural/Political<br/>
-*  Operational<br/>
-*  Performance<br/>
-*  Platform Compatibility<br/>
-*  Scalability<br/>
-*  Security<br/>
-*  Stability<br/>
+**1. Performance:**<br/> 
+* This application should be available 24x7, 365 days for users except during maintenance and allow users to login quickly.<br/>
+* Login information should store instantly.  
+* There should not be any page loading delays which cause inconvenience to users.<br/>
+* Importing data into database should be fast.<br/>
+* Generate data instantaneously requested by users.<br/>
+
+**2. Operational:**<br/>
+* This application will run on any system which has browser.
+* Imported data should be present in database. 
+* It should support with commonly used browsers like Google Chrome, IE.
+
+3.  Availability<br/>
+4.  Backup<br/>
+5.  Code Re-usability<br/>
+6.  Cultural/Political<br/>
+7.  Security<br/>
+8.  Platform Compatibility<br/>
+9.  Scalability<br/>
+10. Stability<br/>
 
