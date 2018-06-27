@@ -14,10 +14,14 @@
 * Imported data should be present in database. 
 * It should support with commonly used browsers like Google Chrome, IE.
 
-3.  Availability<br/>
+**3. Cultural/Political:**<br/>
+* The information of students is protected with data protection act.
+* Data of the students is collected and stored after an agreement with the student
+
+
 4.  Backup<br/>
 5.  Code Re-usability<br/>
-6.  Cultural/Political<br/>
+6.  Availability<br/>
 7.  Security<br/>
 8.  Platform Compatibility<br/>
 9.  Scalability<br/>
