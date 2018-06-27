@@ -2,8 +2,8 @@
 ## <b>1. User Account Management</b>
 * The system SHALL allow the user to log in and authenticate the user if he/she enter proper credentials.
 * The system SHALL allow only authorized users like (admins of the NW success 360, staff members) to log in. The visiting user will have only access to the information and contact info in the Page.
-* Homepage for NW Success 360 staff and other staff members SHALL have the dashboard with two options: Upload data and Generate reports.
-* The only extra feature SHALL be present for the admin would manage users.
+* The system shall provide staff members to have a dashboard with two options one for Uploading data and other for Generating reports.
+* The system shall provide admin to Manage users, along with the uploading data and generating reports.
 
 ## <b>2. Admin Account Management</b>
 * The system SHALL authorize the user to log in as Admin/Superuser after authenticating their credentials.
