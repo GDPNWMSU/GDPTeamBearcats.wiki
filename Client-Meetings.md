@@ -31,7 +31,7 @@ The client is expecting an application that can generate reports which filter th
 
 <h3>Follow Up Mail</h3><br/>
 
-** Date: 06/25/2018**
+**Date: 06/25/2018**
 We have sent a mail to the client requesting, for the sample data and expected output reports so, that our team can analyze and know what requirements are needed by the client in the web app and put them in the prototype.
 
 **Date: 06/26/2018**
