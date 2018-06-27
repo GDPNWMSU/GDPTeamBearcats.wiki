@@ -19,9 +19,9 @@
 * Data of the students is collected and stored after an agreement with the student
 
 
-4.  Backup<br/>
-5.  Code Re-usability<br/>
-6.  Availability<br/>
+**4.  Backup:**<br/>
+**5.  Code Re-usability**<br/>
+**6.  Availability**<br/>
 7.  Security<br/>
 8.  Platform Compatibility<br/>
 9.  Scalability<br/>
