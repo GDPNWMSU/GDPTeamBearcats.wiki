@@ -1,17 +1,17 @@
 # Iteration 1:
 
-**Some of non-functional requirements are listed below:**
+**Some of the Non-Functional requirements are listed below:**
 
 **1. Performance:**<br/> 
 * This application should be available 24x7, 365 days for users except during maintenance and allow users to login quickly.<br/>
 * Login information should store instantly.  
 * There should not be any page loading delays which cause inconvenience to users.<br/>
-* Importing data into database should be fast.<br/>
+* Importing data into the database should be fast.<br/>
 * Generate data instantaneously requested by users.<br/>
 
 **2. Operational:**<br/>
-* This application will run on any system which has browser.
-* Imported data should be present in database. 
+* This application will run on any system which has the browser.
+* Imported data should be present in the database. 
 * It should support with commonly used browsers like Google Chrome, IE.
 
 **3. Cultural/Political:**<br/>
@@ -20,9 +20,10 @@
 
 
 **4.  Backup:**<br/>
-* In case the data is lost ,a copy of data  is maintained as a backup to recover the data.
+* In case the data is lost, a copy of data is maintained as a backup to recover the data in the local systems.
+
 **5.  Security**<br/>
-* The system should allow only the NW student centre staff members to access the website.
+* The system should allow only the NW student center staff members to access the website.
 * The data which is being accessed here is confidential so the system should only allow authorized users to access the data
 * The system shouldn't allow the staff members to edit the contents of the data
 
