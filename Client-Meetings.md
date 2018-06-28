@@ -51,3 +51,6 @@ We have sent a mail to the client to discuss the some of our doubts and sample r
 
 * Discuss regarding the sample reports and queries which we have got during the iteration-1 process.
 
+<h3>Follow Up details</h3><br/>
+* our client has declined today's meeting, so our team has planned to review the reports and analyse what are the important fields that are required in the application and design database.
+
