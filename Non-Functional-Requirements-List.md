@@ -48,6 +48,12 @@
 * While designing UI  we can use the .ejs rather than be coding repeatedly.
 
 **10. Platform Compatibility**<br/>
+* The application is cross platform compatible .
+* It is also cross browser comaptible and can be opened with all major browsers.
 
-**11. Stability**<br/>
+**11. Easy access**<br/>
+* The report generation with the application using multiple filters is easy.
+* The import and export of data from database is easy with the options like import data and export data.
+
+**12. Stability**<br/>
 
