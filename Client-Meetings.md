@@ -37,3 +37,17 @@ We have sent a mail to the client requesting, for the sample data and expected o
 **Date: 06/26/2018**<br/>
 We got the response from our client. They have sent us some sample reports and mentioned that they will be sending us more reports if needed. Our team has started working on prototypes.
 
+<h3>Team Meeting-2</h3>
+
+We have sent a mail to the client to discuss the some of our doubts and sample reports generation.
+
+**Date:** 06/27/2018, 2:00 PM-2:30 PM 
+
+**Place:** B.D.Owens Library.
+
+**Members going to Attend:** Raja Srikar Karthik Chinta, Aditya Jytohiswaroop Malireddy, PhaniVardhan Gurram, Pravalika Kawali, Sangeetha Detne, Leslie Chandler.
+
+**Agenda:**
+
+* Discuss regarding the sample reports and queries which we have got during the iteration-1 process.
+
