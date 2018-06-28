@@ -21,6 +21,7 @@
 
 **4.  Backup:**<br/>
 * In case the data is lost, a copy of data is maintained as a backup to recover the data in the local systems.
+* If need "cron jobs" is a service which is available used for regularly updating the data to the database.
 
 **5.  Security:**<br/>
 * The system should allow only the NW student center staff members to access the website.
