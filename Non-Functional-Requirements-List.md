@@ -42,9 +42,12 @@
 * The system should be operational on mobile devices with various operating conditions like different screen sizes, performances.
 * The system should also make use of different input devices on a mobile device like touch screen, camera. 
 
-9.  Code Re-usability<br/>
 
-10. Platform Compatibility<br/>
+**9.Code Re-usability**<br/>
+* The application makes use of different libraries and classes(helper in PHP) which can be used in different pages for updating and for generating the reports from the server.
+* While designing UI  we can use the .ejs rather than be coding repeatedly.
 
-11. Stability<br/>
+**10. Platform Compatibility**<br/>
+
+**11. Stability**<br/>
 
