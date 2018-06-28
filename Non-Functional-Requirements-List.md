@@ -22,16 +22,23 @@
 **4.  Backup:**<br/>
 * In case the data is lost, a copy of data is maintained as a backup to recover the data in the local systems.
 
-**5.  Security**<br/>
+**5.  Security:**<br/>
 * The system should allow only the NW student center staff members to access the website.
 * The data which is being accessed here is confidential so the system should only allow authorized users to access the data
 * The system shouldn't allow the staff members to edit the contents of the data
 
-**6.  Code Re-usability**<br/>
-**7.  Availability**<br/>
+**6.  Availability:**<br/>
 * The data from this application is stored in a secured database and is made available to the authorized persons.
 * If the internet service is disrupted while sending data to server the information can be sent again on verification.
-8.  Platform Compatibility<br/>
-9.  Scalability<br/>
+
+**7. Scalability:<br/>**
+* It specifies the availability of the factors required for this application in terms of the physical components of the process i.e., data storage, network bandwidth, hardware etc.
+* To improve the performance of work, there should be different software and hardware entities on a single unit.<br/> 
+* The resources in this application should handle more work and additional capacities.<br/>
+
+8.  Code Re-usability<br/>
+9. Platform Compatibility<br/>
+
+
 10. Stability<br/>
 
