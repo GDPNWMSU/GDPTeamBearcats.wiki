@@ -3,7 +3,7 @@
 **Some of the Non-Functional requirements are listed below:**
 
 **1. Performance:**<br/> 
-* This application should be available 24x7, 365 days for users except during maintenance and allow users to login quickly.<br/>
+* This application should be available 24x7, 365 days for users except during maintenance and allow users to log in quickly.<br/>
 * Login information should store instantly.  
 * There should not be any page loading delays which cause inconvenience to users.<br/>
 * Importing data into the database should be fast.<br/>
@@ -17,7 +17,6 @@
 **3. Cultural/Political:**<br/>
 * The information of students is protected with data protection act.
 * Data of the students is collected and stored after an agreement with the student
-
 
 **4.  Backup:**<br/>
 * In case the data is lost, a copy of data is maintained as a backup to recover the data in the local systems.
@@ -37,9 +36,15 @@
 * To improve the performance of work, there should be different software and hardware entities on a single unit.<br/> 
 * The resources in this application should handle more work and additional capacities.<br/>
 
-8.  Code Re-usability<br/>
-9. Platform Compatibility<br/>
+**8. Mobility:**<br/>
 
+* Mobility specifies the suitability of the system for different platforms. <br/>
+* The system should be operational on mobile devices with various operating conditions like different screen sizes, performances.
+* The system should also make use of different input devices on a mobile device like touch screen, camera. 
 
-10. Stability<br/>
+9.  Code Re-usability<br/>
+
+10. Platform Compatibility<br/>
+
+11. Stability<br/>
 
