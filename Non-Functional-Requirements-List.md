@@ -20,6 +20,7 @@
 
 
 **4.  Backup:**<br/>
+* In case the data is lost ,a copy of data  is maintained as a backup to recover the data.
 **5.  Security**<br/>
 * The system should allow only the NW student centre staff members to access the website.
 * The data which is being accessed here is confidential so the system should only allow authorized users to access the data
@@ -27,6 +28,8 @@
 
 **6.  Code Re-usability**<br/>
 **7.  Availability**<br/>
+* The data from this application is stored in a secured database and is made available to the authorized persons.
+* If the internet service is disrupted while sending data to server the information can be sent again on verification.
 8.  Platform Compatibility<br/>
 9.  Scalability<br/>
 10. Stability<br/>
