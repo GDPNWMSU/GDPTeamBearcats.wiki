@@ -17,7 +17,8 @@ _This is a GDP-1 project repository with team of five people._
 4.[Usecases](https://github.com/GDPNWMSU/GDPTeamBearcats/wiki/Use-Cases) <br/>
 5.[Client Meetings](https://github.com/GDPNWMSU/GDPTeamBearcats/wiki/Client-Meetings) <br/> 
 6.[List of proposed prototypes](https://github.com/GDPNWMSU/GDPTeamBearcats/wiki/List-of-Proposed-Prototypes) <br/>
-7.[Non functional requirements List](https://github.com/GDPNWMSU/GDPTeamBearcats/wiki/Non-functional-Requirements-List)
+7.[Non functional requirements List](https://github.com/GDPNWMSU/GDPTeamBearcats/wiki/Non-functional-Requirements-List)<br/>
+8.[Data Management Plan](https://github.com/GDPNWMSU/GDPTeamBearcats/wiki/Data-Managenment-Plan)
 ***
 ![Bearcats](https://github.com/GDPNWMSU/GDPTeamBearcats/blob/master/Images/bearcat.jpg)
 ***
