@@ -60,3 +60,9 @@
 * The application should perform consistently the specified functions without failure.<br/> 
 * In the case of a failure, application should be able to rebuilt its performance level and recover the data directly affected.<br/>  
 * It should be more specific on the software failure consequences, how to protect from failures, an action plan for error detection and for correction.<br/> 
+
+**13. Reliability:**<br/>
+* The probability that a product will operate for a specified number of transactions without failure is reliability. 
+* The application meets all the requirements of the client and is designed as it was intended to perform.
+* The data stored from the application has no redundancy.
+* The test results of reliability should be stated in terms of measurements.
