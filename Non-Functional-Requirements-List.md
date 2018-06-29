@@ -55,5 +55,8 @@
 * The report generation with the application using multiple filters is easy.
 * The import and export of data from database is easy with the options like import data and export data.
 
-**12. Stability**<br/>
+**12. Stability:**<br/>
 
+* The application should perform consistently the specified functions without failure.<br/> 
+* In the case of a failure, application should be able to rebuilt its performance level and recover the data directly affected.<br/>  
+* It should be more specific on the software failure consequences, how to protect from failures, an action plan for error detection and for correction.<br/> 
