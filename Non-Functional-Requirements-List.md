@@ -65,4 +65,10 @@
 * The probability that a product will operate for a specified number of transactions without failure is reliability. 
 * The application meets all the requirements of the client and is designed as it was intended to perform.
 * The data stored from the application has no redundancy.
-* The test results of reliability should be stated in terms of measurements.
+* The test results of reliability should be stated in terms of measurements.</br>
+
+**14. Integrity:**<br/>
+*  The application can handle interface failures,by fixing the errors as soon as possible
+*  Any bad data coming through the application can be filtered out while importing data.
+*  Referential integrity constraint in databases tables is applied to maintain consistency of the database.
+*  Image standards are maintained if any images used in the application.
