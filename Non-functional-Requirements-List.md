@@ -1,13 +1,13 @@
 # Iteration 1:
 
-**Some of the Non-Functional requirements are listed below:**
+**Some of the non-functional requirements are listed below:**
 
 **1. Performance:**<br/> 
 * This application should be available 24x7, 365 days for users except during maintenance and allow users to log in quickly.<br/>
-* Login information should store instantly.  
+* Login information should store in no time.  
 * There should not be any page loading delays which cause inconvenience to users.<br/>
 * Importing data into the database should be fast.<br/>
-* Generate data instantaneously requested by users.<br/>
+* Generate data promptly requested by users.<br/>
 
 **2. Operational:**<br/>
 * This application will run on any system which has the browser.
@@ -16,7 +16,7 @@
 
 **3. Cultural/Political:**<br/>
 * The information of students is protected with data protection act.
-* Data of the students is collected and stored after an agreement with the student
+* Data of the students is collected and stored after an agreement with the student.
 
 **4.  Backup:**<br/>
 * In case the data is lost, a copy of data is maintained as a backup to recover the data in the local systems.
@@ -24,8 +24,8 @@
 
 **5.  Security:**<br/>
 * The system should allow only the NW student center staff members to access the website.
-* The data which is being accessed here is confidential so the system should only allow authorized users to access the data
-* The system shouldn't allow the staff members to edit the contents of the data
+* The data which is being accessed here is confidential so the system should only allow authorized users to access the data.
+* The system shouldn't allow the staff members to edit the contents of the data.
 
 **6.  Availability:**<br/>
 * The data from this application is stored in a secured database and is made available to the authorized persons.
@@ -43,15 +43,15 @@
 * The system should also make use of different input devices on a mobile device like touch screen, camera. 
 
 
-**9.Code Re-usability**<br/>
+**9. Code Re-Usability:**<br/>
 * The application makes use of different libraries and classes(helper in PHP) which can be used in different pages for updating and for generating the reports from the server.
 * While designing UI  we can use the .ejs rather than be coding repeatedly.
 
-**10. Platform Compatibility**<br/>
+**10. Platform Compatibility:**<br/>
 * The application is cross platform compatible .
 * It is also cross browser comaptible and can be opened with all major browsers.
 
-**11. Easy access**<br/>
+**11. Easy Access:**<br/>
 * The report generation with the application using multiple filters is easy.
 * The import and export of data from database is easy with the options like import data and export data.
 
@@ -68,7 +68,12 @@
 * The test results of reliability should be stated in terms of measurements.</br>
 
 **14. Integrity:**<br/>
-*  The application can handle interface failures,by fixing the errors as soon as possible
+*  The application can handle interface failures, by fixing the errors as soon as possible.
 *  Any bad data coming through the application can be filtered out while importing data.
 *  Referential integrity constraint in databases tables is applied to maintain consistency of the database.
 *  Image standards are maintained if any images used in the application.
+
+**15. Robustness:<br/>**
+* The application should tackle with errors during execution and cope with erroneous input.<br/>
+* Handle these kind of the problems like when internet connection goes down, power outage problems, hardware failure or replacement, invalid inputs etc., to avoid inconvenience to the users.<br/>
+* It should determine the recovery time, percentage of events causing catastrophic failure and probability of a data corruption after a failure.<br/>
