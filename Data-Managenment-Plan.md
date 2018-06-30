@@ -17,4 +17,10 @@ As we are not requirement clear and our client has declined this week meeting we
 <li>As all the data will be in the server in case of the system crash we the pull the records from server.<br />
 <li>As data here is very confidential we can restricting by giving only read access to the staff members.<br /></ul>
 
-<h3>Mapping of functional requirements to data storage</h3><br />
+<h3>Mapping of functional requirements to data storage</h3>
+
+<h3>Access, sharing and re-use</h3> 
+<li> The uploaded data in the application is managed by Student Success Center Staff and admin. 
+<li> The data is confidential and users with valid accounts can be able to access this data based on their predefined roles.
+<li> Users within the organization can access the data and cannot be shared with any external organizations.
+<li> As the data contains confidential information, re-use and redistribution of this data sets is not allowed and access to the database is not provided to any external agencies. 
