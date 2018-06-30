@@ -1,6 +1,6 @@
 # Iteration 1:
 
-**Some of the non-functional requirements are listed below:**
+**Some of the Non-Functional requirements are listed below:**
 
 **1. Performance:**<br/> 
 * This application should be available 24x7, 365 days for users except during maintenance and allow users to log in quickly.<br/>
