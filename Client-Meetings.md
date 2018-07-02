@@ -2,14 +2,13 @@
 
 We sent mail to the client and received a response stated that the meeting is at B.D.Owens Library.  We have the basic idea on the application and we would like to gather complete information and requirements about the project from the client.
 
-**Date:** 06/21/2018,  1:30 PM - 3 PM
+**Date:** 06/21/2018, 1:30 PM-3:00 PM
 
-**Place:** B.D.Owens Library.
+**Place:** B.D.Owens Library
 
 **Members going to Attend:** Raja Srikar Karthik Chinta, Aditya Jytohiswaroop Malireddy, PhaniVardhan Gurram, Pravalika Kawali, Sangeetha Detne, Leslie Chandler.
 
 **About:**
-
 * What should be done in the project.
 * How to start the process.
 * Listed the questions for the client that we need to ask.
@@ -17,19 +16,18 @@ We sent mail to the client and received a response stated that the meeting is at
 * What is the overall purpose of the product or project?
 * who are the users of this project?
 
-<h3>Meeting Minutes</h3><br/>
-
+<h3>Meeting Minutes</h3>
 * <b>Title:</b>Generating Reports<br/>
-* <b>Location:</b> B.D.Owens Library.<br/>
+* <b>Location:</b> B.D.Owens Library<br/>
 * <b>Members attended:</b>Raja Srikar Karthik Chinta, Aditya Jytohiswaroop Malireddy, PhaniVardhan Gurram, Pravalika Kawali, Sangeetha Detne, Leslie Chandler.<br/>
-* <b>Duration:</b>1:30PM-3PM.<br/>
+* <b>Duration:</b>1:30 PM-3:00 PM<br/>
 * <b>Agenda:</b> Gathering of the requirements from the client and walk-through of the existing application.<br/>
 * <b>Discussion and conclusion:</b><br/>
 The client gave a  walk-through of the existing application and explained the various reports that are generated using the existing application.<br/>
 
 The client is expecting an application that can generate reports which filter the activity reports, flags report and appointment reports. Also, we have requested the client to provide us the sample data which helps us in analyzing the scope and the client agreed to our request.  <br/>
 
-<h3>Follow Up Mail</h3><br/>
+**Follow Up Details:<br/>**
 
 **Date: 06/25/2018**<br/>
 We have sent a mail to the client requesting, for the sample data and expected output reports so, that our team can analyze and know what requirements are needed by the client in the web app and put them in the prototype.
@@ -39,18 +37,32 @@ We got the response from our client. They have sent us some sample reports and m
 
 <h3>Team Meeting-2</h3>
 
-We have sent a mail to the client to discuss the some of our doubts and sample reports generation.
+We have sent a mail to the client to discuss the some of our doubts and sample reports generation. <br/>
 
 **Date:** 06/27/2018, 2:00 PM-2:30 PM 
 
-**Place:** B.D.Owens Library.
+**Place:** B.D.Owens Library
 
 **Members going to Attend:** Raja Srikar Karthik Chinta, Aditya Jytohiswaroop Malireddy, PhaniVardhan Gurram, Pravalika Kawali, Sangeetha Detne, Leslie Chandler.
 
-**Agenda:**
+**About:**
 
 * Discuss regarding the sample reports and queries which we have got during the iteration-1 process.
 
-<h3>Follow Up details</h3><br/>
-* our client has declined today's meeting, so our team has planned to review the reports and analyse what are the important fields that are required in the application and design database.
+**Follow Up Details:<br/>**
+* Our client has declined today's meeting, so our team has planned to review the reports and analyse what are the important fields that are required in the application and design database.
+
+<h3>Team Meeting-3</h3>
+
+We have sent a mail to the client to get information on expected output report data to work on the project.<br/>
+
+**Date:** 07/2/2018, 1:30 PM-3:00 PM<br/> 
+
+**Place:** B.D.Owens Library<br/>
+
+**Members going to Attend:** Raja Srikar Karthik Chinta, Aditya Jytohiswaroop Malireddy, PhaniVardhan Gurram, Pravalika Kawali, Sangeetha Detne, Leslie Chandler.
+
+**About:<br/>**
+* What are the client's expectations on the reporting data output?
+
 
