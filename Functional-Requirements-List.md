@@ -15,9 +15,11 @@
 
 ## <b>3. Import Report Data into Application</b>
 3.1 The system SHALL allow the user to import the report data into the application.  <br/>
-3.2 The system MUST allow the user to upload excel file to the application.<br/>
-3.3 The system MAY allow the user to upload CSV file to the application.<br/>
-3.4 The system MAY allow the user to filter the required columns in the application, once the report is uploaded. <br/>
+3.2 The system MUST allow the user to select the required format from the dropdown list. <br/>
+3.3 The system MUST allow the user to upload excel file to the application.<br/>
+3.4 The system MAY allow the user to upload CSV file to the application.<br/>
+3.5 The system SHALL show an error message if the user uploads incorrect file format. <br/>
+3.6 The system MAY allow the user to filter the required columns in the application, once the report is uploaded. <br/>
 
 ## <b>4. Report Generation</b>
 4.1 The system SHALL allow the user to select columns that can be generated for the desired report. <br/>
