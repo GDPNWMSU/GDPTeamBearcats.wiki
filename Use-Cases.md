@@ -14,10 +14,10 @@
 **_Description_**: Student Success Center admin can manage their own profile and can manage the user accounts. The admin can add new user accounts, edit the details, delete existing accounts and can view the users. Once the admin makes necessary changes, the system updates the changes in the database file  <br/>
 **_Preconditions_**: Admin account should have been added as a root user account and admin should log in to the account. <br/>
 **_Normal Course_**:
-1. Admin should log in to the account. <br/>
-2. Navigate to the home page and select the manage account option. <br/>
-3. In the manage account page, admin can add a new user account, edit, delete the existing user accounts. <br/>
-4. Admin can be able to view the updated user accounts and their information.
+1.1. Admin should log in to the account. <br/>
+1.2. Navigate to the home page and select the manage account option. <br/>
+1.3. In the manage account page, admin can add a new user account, edit, delete the existing user accounts. <br/>
+1.4. Admin can be able to view the updated user accounts and their information.
 
 ## Use Case Scenario 2<br/>
 **_Use Case Name_**: Login <br/>
@@ -27,10 +27,10 @@ _**Actor**_: Student Success Center admin/staff<br/>
 _**Level**_: Strategic level <br/>
 **_Preconditions_**: User should have an existing account to log in. <br/>
 **_Normal Course_**:
-1. The user should provide their unique username/id and password. <br/>
-2. The user should click on submit button. <br/>
-3. The system validates the credentials provided by the user. <br/>
-4. The user is logged into the account if the credentials are correct or else an error message will be displayed. <br/>
+2.1. The user should provide their unique username/id and password. <br/>
+2.2. The user should click on submit button. <br/>
+2.3. The system validates the credentials provided by the user. <br/>
+2.4. The user is logged into the account if the credentials are correct or else an error message will be displayed. <br/>
 
 ## Use Case Scenario 3<br/>
 **_Use Case Name_**: Password Reset<br/>
@@ -40,10 +40,10 @@ _**Level**_: Strategic level <br/>
 **_Level_**: Strategic level <br/>
 **_Preconditions_**: User should be a registered member. <br/>
 **_Normal Course_**:
-1. The user should provide their unique username/id and password. <br/>
-2. If the password provided by the user is wrong or if the user forgets the password, the system requests for an email id or phone number to send the link to reset the password.<br/>
-4. By clicking on the link provided, the user can reset the password by providing the old password and new password. <br/>
-5. The system updates and confirms the new password.
+3.1. The user should provide their unique username/id and password. <br/>
+3.2. If the password provided by the user is wrong or if the user forgets the password, the system requests for an email id or phone number to send the link to reset the password.<br/>
+3.3. By clicking on the link provided, the user can reset the password by providing the old password and new password. <br/>
+3.4. The system updates and confirms the new password.
 
 ## Use Case Scenario 4<br/>
 **_Use Case Name_**: Import Notes Excel File <br/>
@@ -53,12 +53,12 @@ _**Level**_: Strategic level <br/>
 **_Level_**: Strategic level <br/>
 **_Preconditions_**:  The user will login into the account through valid login credentials. <br/>
 **_Normal Course_**:
-1. The user will navigate to the home page and selects upload data option to upload data files <br/>
-2. Select file type from the drop-down list provided </br>
-3. To upload, the user should select at least one file type provided <br/>
-4. If the user selects incorrect file then an error message is displayed to select correct file <br/>
-5. After correct file upload, uploaded excel file is saved into the database <br/>
-6. The uploaded file status will be updated by the system to the user <br/>
+4.1. The user will navigate to the home page and selects upload data option to upload data files <br/>
+4.2. Select file type from the drop-down list provided </br>
+4.3. To upload, the user should select at least one file type provided <br/>
+4.4. If the user selects incorrect file then an error message is displayed to select correct file <br/>
+4.5. After correct file upload, uploaded excel file is saved into the database <br/>
+4.6. The uploaded file status will be updated by the system to the user <br/>
 
 ## Use Case Scenario 5<br/>
 **_Use Case Name_**: Import activity excel files <br/>
@@ -68,12 +68,12 @@ _**Level**_: Strategic level <br/>
 **_Level_**: Strategic level <br/>
 **_Preconditions_**: User must log-in to the account.  <br/>
 **_Normal Course_**:<br/>
-1. The user navigates to the home page and selects upload data option to upload data file.<br/>
-2. Select file type from the drop-down list provided in the upload page.</br>
-3. To upload, the user should select at least one file type provided. <br/>
-4. If the user selects an incorrect file, then an error message should be displayed to select correct file. <br/>
-5. Once the file is uploaded, the excel file is saved into the database. <br/>
-6. The uploaded file status will be updated by the system to the user and it is retrieved during reports generation. <br/>
+5.1. The user navigates to the home page and selects upload data option to upload data file.<br/>
+5.2. Select file type from the drop-down list provided in the upload page.</br>
+5.3. To upload, the user should select at least one file type provided. <br/>
+5.4. If the user selects an incorrect file, then an error message should be displayed to select correct file. <br/>
+5.5. Once the file is uploaded, the excel file is saved into the database. <br/>
+5.6. The uploaded file status will be updated by the system to the user and it is retrieved during reports generation. <br/>
 
 ## Use Case Scenario 6<br/>
 **_Use Case Name_**: Import flags excel files <br/>
@@ -83,11 +83,11 @@ _**Level**_: Strategic level <br/>
 **_Level_**: Strategic level <br/>
 **_Preconditions_**: User must log-in to the account.  <br/>
 **_Normal Course_**:<br/>
-1. The user will select the upload option to upload the files.<br/>
-2. After choosing this option, the user must select the type of file "excel" from the drop-down menu.<br/>
-3. after uploading the excel file. The excel data is saved into the database <br/>
-4. The user gets an acknowledgment showing the data is saved into the database.<br/>
-6. The user logs out from the account.<br/>
+6.1. The user will select the upload option to upload the files.<br/>
+6.2. After choosing this option, the user must select the type of file "excel" from the drop-down menu.<br/>
+6.3. after uploading the excel file. The excel data is saved into the database <br/>
+6.4. The user gets an acknowledgment showing the data is saved into the database.<br/>
+6.5. The user logs out from the account.<br/>
 
 ## Use Case Scenario 7<br/>
 **_Use Case Name_**: Generate individual adviser reports <br/>
@@ -97,12 +97,12 @@ _**Level**_: Strategic level <br/>
 **_Level_**: Strategic level <br/>
 **_Preconditions_**: The user must have a valid username and password and required data should be present in the database on specific dates  <br/>
 **_Normal Course_**:
-1. The user should log in to the account <br/>
-2. Navigate to the homepage and click on generate report option </br>
-3. Select ‘Individual Adviser Report’ option from the drop-down list provided <br/>
-4. In the generate reports page, select a specific date (or) select “From date” and “To date” in the calendar displayed <br/>
-5. Provide the required adviser's ID  to generate the appointment report <br/>
-6. The specific report is generated and to save the report into the local system, select the required format  in which report is (Excel/PDF) needed<br/>
+7.1. The user should log in to the account <br/>
+7.2. Navigate to the homepage and click on generate report option </br>
+7.3. Select ‘Individual Adviser Report’ option from the drop-down list provided <br/>
+7.4. In the generate reports page, select a specific date (or) select “From date” and “To date” in the calendar displayed <br/>
+7.5. Provide the required adviser's ID  to generate the appointment report <br/>
+7.6. The specific report is generated and to save the report into the local system, select the required format  in which report is (Excel/PDF) needed<br/>
 Exceptions: If the user entered incorrect adviser ID, then an error message is displayed to provide valid details.
 
 ## Use Case Scenario 8<br/>
@@ -113,11 +113,11 @@ Exceptions: If the user entered incorrect adviser ID, then an error message is d
 **_Level_**: Strategic level <br/>
 **_Preconditions_**: User should log in to the account. The date range that is in the database should be provided. <br/>
 **_Normal Course_**:
-1. The user should log in to the account. <br/>
-2. The user should select the from date and to date. <br/>
-3. After selecting the date Range the user can generate the summary report by clicking on the generate summary option. <br/>
-4. user can save the report into the system by selecting the format.<br/> 
-5. user can log out off the account. <br/> 
+8.1. The user should log in to the account. <br/>
+8.2. The user should select the from date and to date. <br/>
+8.3. After selecting the date Range the user can generate the summary report by clicking on the generate summary option. <br/>
+8.4. User can save the report into the system by selecting the format.<br/> 
+8.5. User can log out off the account. <br/> 
 
 ## Use Case Scenario 9<br/>
 **_Use Case Name_**: Generating Flags Reports <br/>
@@ -127,12 +127,12 @@ Exceptions: If the user entered incorrect adviser ID, then an error message is d
 **_Level_**: Strategic level <br/>
 **_Preconditions_**: User must log in to the account. The date range that is in the database should be provided.  <br/>
 **_Normal Course_**:
-1. The user must able to login into account. <br/>
-2. After validation, the user must able to select the "type of the flag" from the drop-down menu. <br/>
-3. Simultaneously the user has to specify date (or) "To date" and "From date". So that the reports related to that specific date can be generated. <br/>
-4. After selecting the option, the user must click on the generate report button to get the reports of the flag raised. <br/>
-5. And now, the user can able to save the reports in the required format. <br/>
-6. The user logs out from the account. <br/>
+9.1. The user must able to login into account. <br/>
+9.2. After validation, the user must able to select the "type of the flag" from the drop-down menu. <br/>
+9.3. Simultaneously the user has to specify date (or) "To date" and "From date". So that the reports related to that specific date can be generated. <br/>
+9.4. After selecting the option, the user must click on the generate report button to get the reports of the flag raised. <br/>
+9.5. And now, the user can able to save the reports in the required format. <br/>
+9.6. The user logs out from the account. <br/>
 
 ## Use Case Scenario 10<br/>
 **_Use Case Name_**: Generate Notes Report <br/>
@@ -142,12 +142,12 @@ Exceptions: If the user entered incorrect adviser ID, then an error message is d
 **_Level_**: Strategic level <br/>
 **_Preconditions_**: User must log-in to the account. The date range that is in the database should be provided. <br/>
 **_Normal Course_**:<br/>
-1. The user will select the generate report option.<br/>
-2. After choosing this option, the user must select "Notes Report" from the drop-down menu.<br/>
-3. Simultaneously the user has to specify Date (or) "To date" and "From date".So that the reports related to that specific date can be generated. <br/>
-4. After selecting, the user must click on the generate report button to get the reports of the notes.<br/>
-5. Now, the user can able to save the notes reports in the required format(Text, Excel format). <br/>
-6. The user logs out from the account.<br/>
+10.1. The user will select the generate report option.<br/>
+10.2. After choosing this option, the user must select "Notes Report" from the drop-down menu.<br/>
+10.3. Simultaneously the user has to specify Date (or) "To date" and "From date".So that the reports related to that specific date can be generated. <br/>
+10.4. After selecting, the user must click on the generate report button to get the reports of the notes.<br/>
+10.5. Now, the user can able to save the notes reports in the required format(Text, Excel format). <br/>
+10.6. The user logs out from the account.<br/>
 
 ## Use Case Scenario 11<br/>
 **_Use Case Name_**: Exporting from online report <br/>
@@ -157,6 +157,6 @@ Exceptions: If the user entered incorrect adviser ID, then an error message is d
 **_Level_**: Strategic level <br/>
 **_Preconditions_**: User should log in to the account and filter the user requested fields to generate the report. <br/>
 **_Normal Course_**:
-1. The user should log in to the account. <br/>
-2. The user should generate the report by filtering the user requested fields.<br/>
-3. Based on the requirement, the user can export the online report to excel, pdf or CSV file. <br/>
+11.1. The user should log in to the account. <br/>
+11.2. The user should generate the report by filtering the user requested fields.<br/>
+11.3. Based on the requirement, the user can export the online report to excel, pdf or CSV file. <br/>
