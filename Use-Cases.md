@@ -13,7 +13,7 @@
 **_Level_**: User goal level <br/>
 **_Description_**: Student Success Center admin can manage their own profile and can manage the user accounts. The admin can add new user accounts, edit the details, delete existing accounts and can view the users. Once the admin makes necessary changes, the system updates the changes in the database file  <br/>
 **_Preconditions_**: Admin account should have been added as a root user account and admin should log in to the account. <br/>
-**_Normal Course_**:
+**_Normal Course_**:<br/>
 1.1. Admin should log in to the account. <br/>
 1.2. Navigate to the home page and select the manage account option. <br/>
 1.3. In the manage account page, admin can add a new user account, edit, delete the existing user accounts. <br/>
@@ -26,7 +26,7 @@ _**Actor**_: Student Success Center admin/staff<br/>
 **_Scope_**: In reporting application <br/>
 _**Level**_: Strategic level <br/>
 **_Preconditions_**: User should have an existing account to log in. <br/>
-**_Normal Course_**:
+**_Normal Course_**:<br/>
 2.1. The user should provide their unique username/id and password. <br/>
 2.2. The user should click on submit button. <br/>
 2.3. The system validates the credentials provided by the user. <br/>
@@ -39,7 +39,7 @@ _**Level**_: Strategic level <br/>
 **_Scope_**: In reporting application <br/>
 **_Level_**: Strategic level <br/>
 **_Preconditions_**: User should be a registered member. <br/>
-**_Normal Course_**:
+**_Normal Course_**:<br/>
 3.1. The user should provide their unique username/id and password. <br/>
 3.2. If the password provided by the user is wrong or if the user forgets the password, the system requests for an email id or phone number to send the link to reset the password.<br/>
 3.3. By clicking on the link provided, the user can reset the password by providing the old password and new password. <br/>
@@ -52,9 +52,9 @@ _**Level**_: Strategic level <br/>
 **_Scope_**: In reporting application <br/>
 **_Level_**: Strategic level <br/>
 **_Preconditions_**:  The user will login into the account through valid login credentials. <br/>
-**_Normal Course_**:
+**_Normal Course_**:<br/>
 4.1. The user will navigate to the home page and selects upload data option to upload data files <br/>
-4.2. Select file type from the drop-down list provided </br>
+4.2. Select file type from the drop-down list provided <br/>
 4.3. To upload, the user should select at least one file type provided <br/>
 4.4. If the user selects incorrect file then an error message is displayed to select correct file <br/>
 4.5. After correct file upload, uploaded excel file is saved into the database <br/>
@@ -69,7 +69,7 @@ _**Level**_: Strategic level <br/>
 **_Preconditions_**: User must log-in to the account.  <br/>
 **_Normal Course_**:<br/>
 5.1. The user navigates to the home page and selects upload data option to upload data file.<br/>
-5.2. Select file type from the drop-down list provided in the upload page.</br>
+5.2. Select file type from the drop-down list provided in the upload page.<br/>
 5.3. To upload, the user should select at least one file type provided. <br/>
 5.4. If the user selects an incorrect file, then an error message should be displayed to select correct file. <br/>
 5.5. Once the file is uploaded, the excel file is saved into the database. <br/>
@@ -96,9 +96,9 @@ _**Level**_: Strategic level <br/>
 **_Scope_**: In reporting application <br/>
 **_Level_**: Strategic level <br/>
 **_Preconditions_**: The user must have a valid username and password and required data should be present in the database on specific dates  <br/>
-**_Normal Course_**:
+**_Normal Course_**:<br/>
 7.1. The user should log in to the account <br/>
-7.2. Navigate to the homepage and click on generate report option </br>
+7.2. Navigate to the homepage and click on generate report option <br/>
 7.3. Select ‘Individual Adviser Report’ option from the drop-down list provided <br/>
 7.4. In the generate reports page, select a specific date (or) select “From date” and “To date” in the calendar displayed <br/>
 7.5. Provide the required adviser's ID  to generate the appointment report <br/>
@@ -112,7 +112,7 @@ Exceptions: If the user entered incorrect adviser ID, then an error message is d
 **_Scope_**: In reporting application <br/>
 **_Level_**: Strategic level <br/>
 **_Preconditions_**: User should log in to the account. The date range that is in the database should be provided. <br/>
-**_Normal Course_**:
+**_Normal Course_**:<br/>
 8.1. The user should log in to the account. <br/>
 8.2. The user should select the from date and to date. <br/>
 8.3. After selecting the date Range the user can generate the summary report by clicking on the generate summary option. <br/>
@@ -126,7 +126,7 @@ Exceptions: If the user entered incorrect adviser ID, then an error message is d
 **_Scope_**: In reporting application <br/>
 **_Level_**: Strategic level <br/>
 **_Preconditions_**: User must log in to the account. The date range that is in the database should be provided.  <br/>
-**_Normal Course_**:
+**_Normal Course_**:<br/>
 9.1. The user must able to login into account. <br/>
 9.2. After validation, the user must able to select the "type of the flag" from the drop-down menu. <br/>
 9.3. Simultaneously the user has to specify date (or) "To date" and "From date". So that the reports related to that specific date can be generated. <br/>
@@ -156,7 +156,7 @@ Exceptions: If the user entered incorrect adviser ID, then an error message is d
 **_Scope_**: In reporting application <br/>
 **_Level_**: Strategic level <br/>
 **_Preconditions_**: User should log in to the account and filter the user requested fields to generate the report. <br/>
-**_Normal Course_**:
+**_Normal Course_**:<br/>
 11.1. The user should log in to the account. <br/>
 11.2. The user should generate the report by filtering the user requested fields.<br/>
 11.3. Based on the requirement, the user can export the online report to excel, pdf or CSV file. <br/>
