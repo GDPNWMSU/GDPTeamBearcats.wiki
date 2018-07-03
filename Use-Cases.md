@@ -14,10 +14,10 @@
 **_Description_**: Student Success Center admin can manage their own profile and can manage the user accounts. The admin can add new user accounts, edit the details, delete existing accounts and can view the users. Once the admin makes necessary changes, the system updates the changes in the database file  <br/>
 **_Preconditions_**: Admin account should have been added as a root user account and admin should log in to the account. <br/>
 **_Normal Course_**:<br/>
-1.1. Admin should log in to the account. <br/>
-1.2. Navigate to the home page and select the manage account option. <br/>
-1.3. In the manage account page, admin can add a new user account, edit, delete the existing user accounts. <br/>
-1.4. Admin can be able to view the updated user accounts and their information.
+1.1. Admin should log in to the account. (FR 2.1)<br/>
+1.2. Navigate to the home page and select the manage account option. (FR 1.4,2.3)<br/>
+1.3. In the manage account page, admin can add a new user account, edit, delete the existing user accounts. (FR 1.4,2.2)<br/>
+1.4. Admin can be able to view the updated user accounts and their information. (FR 2.3)
 
 ## Use Case Scenario 2<br/>
 **_Use Case Name_**: Login <br/>
@@ -27,10 +27,10 @@ _**Actor**_: Student Success Center admin/staff<br/>
 _**Level**_: Strategic level <br/>
 **_Preconditions_**: User should have an existing account to log in. <br/>
 **_Normal Course_**:<br/>
-2.1. The user should provide their unique username/id and password. <br/>
-2.2. The user should click on submit button. <br/>
-2.3. The system validates the credentials provided by the user. <br/>
-2.4. The user is logged into the account if the credentials are correct or else an error message will be displayed. <br/>
+2.1. The user should provide their unique username/id and password. (FR 1.1,1.4,2.1)<br/>
+2.2. The user should click on submit button. (FR 1.1,1.4,2.1)<br/>
+2.3. The system validates the credentials provided by the user. (FR 1.4,2.1)<br/>
+2.4. The user is logged into the account if the credentials are correct or else an error message will be displayed. (FR 1.1,1.2,1.4,2.1,2.2)<br/>
 
 ## Use Case Scenario 3<br/>
 **_Use Case Name_**: Password Reset<br/>
@@ -40,9 +40,9 @@ _**Level**_: Strategic level <br/>
 **_Level_**: Strategic level <br/>
 **_Preconditions_**: User should be a registered member. <br/>
 **_Normal Course_**:<br/>
-3.1. The user should provide their unique username/id and password. <br/>
-3.2. If the password provided by the user is wrong or if the user forgets the password, the system requests for an email id or phone number to send the link to reset the password.<br/>
-3.3. By clicking on the link provided, the user can reset the password by providing the old password and new password. <br/>
+3.1. The user should provide their unique username/id and password. (FR 1.1,1.4,2.1)<br/>
+3.2. If the password provided by the user is wrong or if the user forgets the password, the system requests for an email id or phone number to send the link to reset the password.(FR 1.1,1.4,2.1)<br/>
+3.3. By clicking on the link provided, the user can reset the password by providing the old password and new password.  (FR 1.2,1.3,2.1)<br/>
 3.4. The system updates and confirms the new password.
 
 ## Use Case Scenario 4<br/>
