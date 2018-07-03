@@ -11,9 +11,3 @@ Here is the list of proposed prototypes by Team Bearcats
 
 ***
 
-# **Iteration 2**
-
-In iteration 2 of proposed prototypes, we are implementing working functional prototypes.
-
-## Functional prototypes
- Find code [here](https://github.com/GDPNWMSU/GDPTeamBearcats/blob/master/src/)
