@@ -5,7 +5,7 @@ According to the client requirements, the main features in the application are :
 <ul><li>Student Details : Student_ID,Student_last name,Student_firstname,Student_username,Student_Email.<br />
 <li>Advisor Details : Advisor_ID,Advisor_last name,Advisor_firstname,Advisor_username,Advisor_Email.<br />
 <li>Appointments and its details : Schedule_timinngs,Appointnment_type,Appointment_reason,Appointment_Location.<br />
-<li>Notes : Appointment_reason,Meeting time,Notes<br />
+<li>Notes : Notes_type,Note_date,Subject_of_Notes,Notes_content,Notes_author.<br />
 <li>Flags Raised and its details : Flag_Defination{Flag_name,Flag Description,Flag_Category}.<br /></ul>
 
 <h3>ER Diagram</h3> 
