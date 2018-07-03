@@ -50,7 +50,7 @@ We have sent a mail to the client to discuss the some of our doubts and sample r
 * Discuss regarding the sample reports and queries which we have got during the iteration-1 process.
 
 **Follow Up Details:<br/>**
-* Our client has declined today's meeting, so our team has planned to review the reports and analyse what are the important fields that are required in the application and design database.
+* Our client has declined today's meeting, so our team has planned to review the reports and analyze what are the important fields that are required in the application and design database.
 <hr />
 
 <h3>Team Meeting-3</h3>
@@ -65,6 +65,7 @@ We have sent a mail to the client to get information on expected output report d
 
 **About:<br/>**
 * What are the client's expectations on the reporting data output?
-* Discussed more in detail regarding sample report 
+* Discussed more in detail regarding sample report
+* Our client forgot to send one of the reports so after asking they have forwarded to us. 
 
 
