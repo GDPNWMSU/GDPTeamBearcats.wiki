@@ -53,12 +53,12 @@ _**Level**_: Strategic level <br/>
 **_Level_**: Strategic level <br/>
 **_Preconditions_**:  The user will login into the account through valid login credentials. <br/>
 **_Normal Course_**:<br/>
-4.1. The user will navigate to the home page and selects upload data option to upload data files <br/>
-4.2. Select file type from the drop-down list provided <br/>
-4.3. To upload, the user should select at least one file type provided <br/>
-4.4. If the user selects incorrect file then an error message is displayed to select correct file <br/>
-4.5. After correct file upload, uploaded excel file is saved into the database <br/>
-4.6. The uploaded file status will be updated by the system to the user <br/>
+4.1. The user will navigate to the home page and selects upload data option to upload data files (FR 3)  <br/>
+4.2. Select file type from the drop-down list provided (FR 3) <br/>
+4.3. To upload, the user should select at least one file type provided (FR 1, 3)<br/>
+4.4. If the user selects incorrect file then an error message is displayed to select correct file (FR 1 ,3)<br/>
+4.5. After correct file upload, uploaded excel file is saved into the database (FR 3) <br/>
+4.6. The uploaded file status will be updated by the system to the user (FR 3) <br/>
 
 ## Use Case Scenario 5<br/>
 **_Use Case Name_**: Import activity excel files <br/>
