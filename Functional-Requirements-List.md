@@ -1,19 +1,17 @@
 # Iteration 1:
 ## <b>1. User Account Management</b>
-1.1 The system SHALL allow the user to log in and authenticate the user if he/she enter proper credentials. <br/>
-1.2 The system MUST show an error message if the user provides invalid credentials. <br/>
-1.3 The system SHALL allow user to reset the password.<br/>
-1.4 The system SHALL allow only authorized users like (admins of the NW success 360, staff members) to log in. The visiting user will have only access to the information and contact info in the Page. <br/>
-1.5 The system SHALL provide staff members to have a dashboard with two options one for Uploading data and other for generating reports. <br/>
-1.6 The system SHALL provide admin to Manage users, along with the uploading of data and generating reports. <br/>
+1.1 The system SHALL allow the user to log in and authenticate the user if he/she enter proper credentials. (Use case 2)<br/>
+1.2 The system MUST show an error message if the user provides invalid credentials. (Use case 2, 3)<br/>
+1.3 The system SHALL allow the user to reset the password. (Use case 3)<br/>
+1.4 The system SHALL allow only authorized users like (admins of the NW success 360, staff members) to log in. The visiting user will have only access to the information and contact info in the Page. (Use case 2)<br/>
+1.5 The system SHALL provide staff members to have a dashboard with two options one for Uploading data and other for generating reports. (Use case 4, 5, 6, 7, 8, 9, 10)<br/>
+1.6 The system SHALL provide admin to Manage users, along with the uploading of data and generating reports. (Use case 1, 4, 5, 6, 7, 8, 9, 10) <br/>
 
 ## <b>2. Admin Account Management</b>
-2.1 The system SHALL authorize the user to log in as Admin/Superuser after authenticating their credentials.<br/>
-2.2 The system MUST show an error message if admin provides invalid credentials. <br>
-2.3The system SHALL allow admin to manage users and super users.<br/>
-2.4 The system SHALL allow admin to generate reports based on Appointments and Student flags.<br/>
-2.5 The system MAY allow admin to generate Graphs based on existing data and metrics.<br/>
-2.6 The system MAY not be able to change existing data or source of report generation. <br/>
+2.1 The system SHALL authorize the user to log in as Admin/Superuser after authenticating their credentials. (Use case 1) <br/>
+2.2 The system MUST show an error message if admin provides invalid credentials. (Use case 1, 3) <br>
+2.3The system SHALL allow admin to manage users and super users. (Use case 1)<br/>
+2.4 The system SHALL allow admin to generate reports based on Appointments and Student flags. (Use case 8, 9)<br/>
 
 ## <b>3. Import Report Data into Application</b>
 3.1 The system SHALL allow the user to import the report data into the application.  <br/>
