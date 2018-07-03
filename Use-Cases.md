@@ -53,12 +53,12 @@ _**Level**_: Strategic level <br/>
 **_Level_**: Strategic level <br/>
 **_Preconditions_**:  The user will login into the account through valid login credentials. <br/>
 **_Normal Course_**:<br/>
-4.1. The user will navigate to the home page and selects upload data option to upload data files (FR 3)  <br/>
-4.2. Select file type from the drop-down list provided (FR 3) <br/>
-4.3. To upload, the user should select at least one file type provided (FR 1, 3)<br/>
-4.4. If the user selects incorrect file then an error message is displayed to select correct file (FR 1 ,3)<br/>
-4.5. After correct file upload, uploaded excel file is saved into the database (FR 3) <br/>
-4.6. The uploaded file status will be updated by the system to the user (FR 3) <br/>
+4.1. The user will navigate to the home page and selects upload data option to upload data files (FR 3.1)  <br/>
+4.2. Select file type from the drop-down list provided (FR 3.2) <br/>
+4.3. To upload, the user should select at least one file type provided (FR 3.2)<br/>
+4.4. If the user selects incorrect file then an error message is displayed to select correct file (FR 3.5)<br/>
+4.5. After correct file upload, uploaded excel file is saved into the database. (FR 3.6) <br/>
+
 
 ## Use Case Scenario 5<br/>
 **_Use Case Name_**: Import activity excel files <br/>
@@ -68,12 +68,11 @@ _**Level**_: Strategic level <br/>
 **_Level_**: Strategic level <br/>
 **_Preconditions_**: User must log-in to the account.  <br/>
 **_Normal Course_**:<br/>
-5.1. The user navigates to the home page and selects upload data option to upload data file.<br/>
-5.2. Select file type from the drop-down list provided in the upload page.<br/>
-5.3. To upload, the user should select at least one file type provided. <br/>
-5.4. If the user selects an incorrect file, then an error message should be displayed to select correct file. <br/>
-5.5. Once the file is uploaded, the excel file is saved into the database. <br/>
-5.6. The uploaded file status will be updated by the system to the user and it is retrieved during reports generation. <br/>
+5.1. The user navigates to the home page and selects upload data option to upload the data file. (FR 3.1)<br/>
+5.2. Select file type from the drop-down list provided in the upload page. (FR 3.2)<br/>
+5.3. To upload, the user should select at least one file type provided. (FR 3.2 )<br/>
+5.4. If the user selects an incorrect file, then an error message should be displayed to select correct file. (FR 3.5) <br/>
+5.5. Once the file is uploaded, the excel file is saved into the database. (FR 3.6) <br/>
 
 ## Use Case Scenario 6<br/>
 **_Use Case Name_**: Import flags excel files <br/>
@@ -83,11 +82,11 @@ _**Level**_: Strategic level <br/>
 **_Level_**: Strategic level <br/>
 **_Preconditions_**: User must log-in to the account.  <br/>
 **_Normal Course_**:<br/>
-6.1. The user will select the upload option to upload the files.<br/>
-6.2. After choosing this option, the user must select the type of file "excel" from the drop-down menu.<br/>
-6.3. after uploading the excel file. The excel data is saved into the database <br/>
-6.4. The user gets an acknowledgment showing the data is saved into the database.<br/>
-6.5. The user logs out from the account.<br/>
+6.1. The user will select the upload option to upload the files. (FR 3.1)<br/>
+6.2. After choosing this option, the user must select the type of file "excel" from the drop-down menu. (FR 3.2, 3.3)<br/>
+6.3. If the user selects an incorrect file, then an error message should be displayed to select correct file. (FR 3.5) <br/>
+6.4. After uploading the excel file. The excel data is saved into the database (FR 3.6)<br/>
+
 
 ## Use Case Scenario 7<br/>
 **_Use Case Name_**: Generate individual adviser reports <br/>
@@ -116,8 +115,8 @@ Exceptions: If the user entered incorrect adviser ID, then an error message is d
 8.1. The user should log in to the account. <br/>
 8.2. The user should select the from date and to date. <br/>
 8.3. After selecting the date Range the user can generate the summary report by clicking on the generate summary option. <br/>
-8.4. User can save the report into the system by selecting the format.<br/> 
-8.5. User can log out off the account. <br/> 
+8.4. The user can save the report into the system by selecting the format.<br/> 
+8.5. The user can log out off the account. <br/> 
 
 ## Use Case Scenario 9<br/>
 **_Use Case Name_**: Generating Flags Reports <br/>
