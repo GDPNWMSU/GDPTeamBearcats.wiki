@@ -6,7 +6,7 @@ We sent mail to the client and received a response stated that the meeting is at
 
 **Place:** B.D.Owens Library
 
-**Members going to Attend:** Raja Srikar Karthik Chinta, Aditya Jytohiswaroop Malireddy, PhaniVardhan Gurram, Pravalika Kawali, Sangeetha Detne, Leslie Chandler.
+**Members going to attend:** Raja Srikar Karthik Chinta, Aditya Jytohiswaroop Malireddy, PhaniVardhan Gurram, Pravalika Kawali, Sangeetha Detne, Leslie Chandler.
 
 **About:**
 * What should be done in the project.
@@ -14,7 +14,7 @@ We sent mail to the client and received a response stated that the meeting is at
 * Listed the questions for the client that we need to ask.
 * When should we have the next meeting.
 * What is the overall purpose of the product or project?
-* who are the users of this project?
+* Who are the users of this project?
 
 <h3>Meeting Minutes</h3>
 <ul><li><b>Title:</b>Generating Reports<br/>
@@ -43,7 +43,7 @@ We have sent a mail to the client to discuss the some of our doubts and sample r
 
 **Place:** B.D.Owens Library
 
-**Members going to Attend:** Raja Srikar Karthik Chinta, Aditya Jytohiswaroop Malireddy, PhaniVardhan Gurram, Pravalika Kawali, Sangeetha Detne, Leslie Chandler.
+**Members going to attend:** Raja Srikar Karthik Chinta, Aditya Jytohiswaroop Malireddy, PhaniVardhan Gurram, Pravalika Kawali, Sangeetha Detne, Leslie Chandler.
 
 **About:**
 
@@ -61,7 +61,7 @@ We have sent a mail to the client to get information on expected output report d
 
 **Place:** B.D.Owens Library<br/>
 
-**Members going to Attend:** Raja Srikar Karthik Chinta, Aditya Jytohiswaroop Malireddy, PhaniVardhan Gurram, Pravalika Kawali, Sangeetha Detne, Leslie Chandler.
+**Members going to attend:** Raja Srikar Karthik Chinta, Aditya Jytohiswaroop Malireddy, PhaniVardhan Gurram, Pravalika Kawali, Sangeetha Detne, Leslie Chandler.
 
 **About:<br/>**
 * What are the client's expectations on the reporting data output?
@@ -69,3 +69,13 @@ We have sent a mail to the client to get information on expected output report d
 * Our client forgot to send one of the reports so after asking they have forwarded to us. 
 
 
+<h3>Meeting Minutes</h3>
+<ul><li><b>Title:</b>Generating Reports<br/>
+<li><b>Date:</b> 7/2/2018<br/>
+<li><b>Location:</b> B.D.Owens Library<br/>
+<li><b>Members attended:</b>Raja Srikar Karthik Chinta, Aditya Jytohiswaroop Malireddy, PhaniVardhan Gurram, Pravalika Kawali, Sangeetha Detne, Leslie Chandler.<br/>
+<li><b>Duration:</b>1:30 PM-3:00 PM<br/>
+<li><b>Agenda:</b> Gathering of the requirements and sample reports from client <br/>
+<li><b>Discussion and conclusion:</b><br/>
+The client gave description about the columns that should be generated in the output reports.<br/></ul>
+The client showed the sample reports and explained about the problems faced while pulling the data from different report and is expecting a summarized report with grouped data in the reports  .<br/>
