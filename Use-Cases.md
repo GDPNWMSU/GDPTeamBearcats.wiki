@@ -96,12 +96,12 @@ _**Level**_: Strategic level <br/>
 **_Level_**: Strategic level <br/>
 **_Preconditions_**: The user must have a valid username and password and required data should be present in the database on specific dates  <br/>
 **_Normal Course_**:<br/>
-7.1. The user should log in to the account <br/>
-7.2. Navigate to the homepage and click on generate report option <br/>
-7.3. Select ‘Individual Adviser Report’ option from the drop-down list provided <br/>
-7.4. In the generate reports page, select a specific date (or) select “From date” and “To date” in the calendar displayed <br/>
-7.5. Provide the required adviser's ID  to generate the appointment report <br/>
-7.6. The specific report is generated and to save the report into the local system, select the required format  in which report is (Excel/PDF) needed<br/>
+7.1. The user should log in to the account (FR 1.1,2.1)<br/>
+7.2. Navigate to the homepage and click on generate report option (FR 1.5,2.4,4.1)<br/>
+7.3. Select ‘Individual Adviser Report’ option from the drop-down list provided (FR 4.1,4.4,5.1,5.3,5.4)<br/>
+7.4. In the generate reports page, select a specific date (or) select “From date” and “To date” in the calendar displayed (FR 4.1,4.4,5.1,5.2) <br/>
+7.5. Provide the required adviser's ID  to generate the appointment report (FR 4.1,4.4,5.1,5.3)<br/>
+7.6. The specific report is generated and to save the report into the local system, select the required format in which report is (Excel/PDF) needed. (FR 4.2,4.3,4.4) <br/>
 Exceptions: If the user entered incorrect adviser ID, then an error message is displayed to provide valid details.
 
 ## Use Case Scenario 8<br/>
@@ -112,11 +112,10 @@ Exceptions: If the user entered incorrect adviser ID, then an error message is d
 **_Level_**: Strategic level <br/>
 **_Preconditions_**: User should log in to the account. The date range that is in the database should be provided. <br/>
 **_Normal Course_**:<br/>
-8.1. The user should log in to the account. <br/>
-8.2. The user should select the from date and to date. <br/>
-8.3. After selecting the date Range the user can generate the summary report by clicking on the generate summary option. <br/>
-8.4. The user can save the report into the system by selecting the format.<br/> 
-8.5. The user can log out off the account. <br/> 
+8.1. The user should log in to the account. (FR 1.1,2.1)<br/>
+8.2. The user should select the from date and to date. (FR 4.1,4.4,5.1,5.2)<br/>
+8.3. After selecting the date Range the user can generate the summary report by clicking on the generate summary option. (FR 4.4,5.5)<br/>
+8.4. The user can save the report into the system by selecting the format. (FR 4.2,4.3)<br/> 
 
 ## Use Case Scenario 9<br/>
 **_Use Case Name_**: Generating Flags Reports <br/>
