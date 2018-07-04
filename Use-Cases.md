@@ -125,12 +125,11 @@ Exceptions: If the user entered incorrect adviser ID, then an error message is d
 **_Level_**: Strategic level <br/>
 **_Preconditions_**: User must log in to the account. The date range that is in the database should be provided.  <br/>
 **_Normal Course_**:<br/>
-9.1. The user must able to login into account. <br/>
-9.2. After validation, the user must able to select the "type of the flag" from the drop-down menu. <br/>
-9.3. Simultaneously the user has to specify date (or) "To date" and "From date". So that the reports related to that specific date can be generated. <br/>
-9.4. After selecting the option, the user must click on the generate report button to get the reports of the flag raised. <br/>
-9.5. And now, the user can able to save the reports in the required format. <br/>
-9.6. The user logs out from the account. <br/>
+9.1. The user must able to login into account. (FR 1.1, 2.1)  <br/>
+9.2. After validation, the user must able to select the "type of the flag" from the drop-down menu. (FR 3.2)<br/>
+9.3. Simultaneously the user has to specify date (or) "To date" and "From date". So that the reports related to that specific date can be generated. (FR 4.1,4.4,5.1,5.2) <br/>
+9.4. After selecting the option, the user must click on the generate report button to get the reports of the flag raised. (FR 4.4, 5.5)<br/>
+9.5. And now, the user can able to save the reports in the required format. (FR 4.2, 4.3) <br/>
 
 ## Use Case Scenario 10<br/>
 **_Use Case Name_**: Generate Notes Report <br/>
@@ -140,12 +139,11 @@ Exceptions: If the user entered incorrect adviser ID, then an error message is d
 **_Level_**: Strategic level <br/>
 **_Preconditions_**: User must log-in to the account. The date range that is in the database should be provided. <br/>
 **_Normal Course_**:<br/>
-10.1. The user will select the generate report option.<br/>
-10.2. After choosing this option, the user must select "Notes Report" from the drop-down menu.<br/>
-10.3. Simultaneously the user has to specify Date (or) "To date" and "From date".So that the reports related to that specific date can be generated. <br/>
-10.4. After selecting, the user must click on the generate report button to get the reports of the notes.<br/>
-10.5. Now, the user can able to save the notes reports in the required format(Text, Excel format). <br/>
-10.6. The user logs out from the account.<br/>
+10.1. The user should login to the account. (FR 1.1, 2.1) <br/>
+10.2. After choosing this option, the user must select "Notes Report" from the drop-down menu. (FR 3.2)<br/>
+10.3. Simultaneously the user has to specify Date (or) "To date" and "From date".So that the reports related to that specific date can be generated. (FR 4.1,4.4,5.1,5.2)<br/>
+10.4. After selecting, the user must click on the generate report button to get the reports of the notes. (FR 4.4, 5.5) <br/>
+10.5. Now, the user can able to save the notes reports in the required format(Text, Excel format). (FR 4.2, 4.3) <br/>
 
 ## Use Case Scenario 11<br/>
 **_Use Case Name_**: Exporting from online report <br/>
@@ -155,6 +153,6 @@ Exceptions: If the user entered incorrect adviser ID, then an error message is d
 **_Level_**: Strategic level <br/>
 **_Preconditions_**: User should log in to the account and filter the user requested fields to generate the report. <br/>
 **_Normal Course_**:<br/>
-11.1. The user should log in to the account. <br/>
-11.2. The user should generate the report by filtering the user requested fields.<br/>
-11.3. Based on the requirement, the user can export the online report to excel, pdf or CSV file. <br/>
+11.1. The user should log in to the account. (FR 1.1, 2.1) <br/>
+11.2. The user should generate the report by filtering the user requested fields.(FR 5.1, 5.2)<br/>
+11.3. Based on the requirement, the user can export the online report to excel, pdf or CSV file. (FR 4.2, 4.3) <br/>
