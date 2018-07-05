@@ -1,12 +1,12 @@
 **<h1>Iteration-1</h1>**
 
 <h3>Summary of data storage </h3> 
-According to the client requirements, the main features in the application are :<br />As if now we have plan these entities.<br />
-<ul><li>Student Details : Student_ID,Student_last name,Student_firstname,Student_username,Student_Email.<br />
-<li>Advisor Details : Advisor_ID,Advisor_last name,Advisor_firstname,Advisor_username,Advisor_Email.<br />
-<li>Appointments and its details : Schedule_timinngs,Appointnment_type,Appointment_reason,Appointment_Location.<br />
-<li>Notes : Notes_type,Note_date,Subject_of_Notes,Notes_content,Notes_author.<br />
-<li>Flags Raised and its details : Flag_Defination{Flag_name,Flag Description,Flag_Category}.<br /></ul>
+According to the client requirements, the main features in the application are :<br />Here are the entities and attributes.<br />
+<ul><li><i><b>Student Details</b></i> : Student_ID,Student_last name,Student_firstname,Student_username,Student_Email.<br />
+<li><i><b>Advisor Details</b></i> : Advisor_ID,Advisor_last name,Advisor_firstname,Advisor_username,Advisor_Email.<br />
+<li><i><b>Appointments and its details</b></i> : Schedule_timinngs,Appointnment_type,Appointment_reason,Appointment_Location.<br />
+<li><i><b>Notes </b></i>: Notes_type,Note_date,Subject_of_Notes,Notes_content,Notes_author.<br />
+<li><i><b>Flags Raised and its details</b></i> : Flag_Defination{Flag_name,Flag Description,Flag_Category}.<br /></ul>
 
 <h3>ER Diagram</h3> 
 
