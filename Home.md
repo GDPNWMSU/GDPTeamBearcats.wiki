@@ -1,13 +1,5 @@
 # Welcome to the TeamBearcats wiki!
 _This is a GDP-1 project repository with team of five people._
-### Team Members
-* Raja Srikar Karthik Chinta
-* Aditya Jytohiswaroop Malireddy 
-* PhaniVardhan Gurram
-* Pravalika Kawali
-* Sangeetha Detne
-***
-
 
 ## **Project Information:**
 
@@ -36,7 +28,7 @@ Data management plan is the document that specifies about the data handled in th
 ### **List of proposed prototypes**
 A prototype is a sample model which is built to test and reconstructed in order to achieve desired output. [List of proposed prototypes](https://github.com/GDPNWMSU/GDPTeamBearcats/wiki/List-of-Proposed-Prototypes) <br/>
 ***
-## **Meeting minutes:**
+## **Meeting Minutes:**
 
 
 ### **Client Meeting Minutes:**
