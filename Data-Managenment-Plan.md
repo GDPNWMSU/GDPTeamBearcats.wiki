@@ -9,7 +9,7 @@ According to the client requirements, the main features in the application are :
 <li>Flags Raised and its details : Flag_Defination{Flag_name,Flag Description,Flag_Category}.<br /></ul>
 
 <h3>ER Diagram</h3> 
-As we are not requirement clear and our client has declined this week meeting we will be discussing with our client next week and draw the ER-diagram.
+
 
 <h3>Initial plans to secure your data, including access restriction, encryption </h3>
 <ul><li>For the storing the passwords in the encrypted format we are using MD5 algorithm.<br />
