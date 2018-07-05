@@ -9,7 +9,7 @@ According to the client requirements, the main features in the application are :
 <li><i><b>Flags Raised and its details</b></i> : Flag_Defination{Flag_name,Flag Description,Flag_Category}.<br /></ul>
 
 <h3>ER Diagram</h3> 
-
+![ER-Diagram](!(https://github.com/GDPNWMSU/GDPTeamBearcats/blob/master/Images/GDP-Er%20diagram%20-%20Page%201%20(1).jpeg))
 
 <h3>Initial plans to secure your data, including access restriction, encryption </h3>
 <ul><li>For the storing the passwords in the encrypted format we are using MD5 algorithm.<br />
