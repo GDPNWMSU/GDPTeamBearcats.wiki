@@ -1,37 +1,33 @@
-# Welcome to the TeamBearcats wiki!
-_This is a GDP-1 project repository with team of five people._
+_Welcome to the TeamBearcats wiki!<br />_
+_This is a Graduate Directed Project - 01 project repository with team of five people._
 
 ## **Project Information:**
 
-### **Project Charter:**
-A project charter is a formal, typically short document that describes your project in its entirety, including what the objectives are, how it will be carried out, and who the stakeholders are. [Project charter](https://github.com/GDPNWMSU/GDPTeamBearcats/wiki/Project-Charter)
+ **Project Charter :** A project charter is a formal, typically short document that describes your project in its entirety, including what the objectives are, how it will be carried out, and who the stakeholders are. <br />
+Here is the link to the [Project Charter](https://github.com/GDPNWMSU/GDPTeamBearcats/wiki/Project-Charter) page.
 
-### **Problem Statement:**
-A problem statement is the concise description of the problem to be addressed. The problem can be understood from the problem statement and worked upon the solution for the problem. Link to our [Problem statement](https://github.com/GDPNWMSU/GDPTeamBearcats/wiki/Problem-Statement) <br/>
+**Problem Statement :** A problem statement is the concise description of the problem to be addressed. The problem can be understood from the problem statement and worked upon the solution for the problem.<br />
+Here is the link to the [Problem statement](https://github.com/GDPNWMSU/GDPTeamBearcats/wiki/Problem-Statement) page. <br/>
 
-### **About the developers:**
-Information regarding the developers. Link to our [About the developers](https://github.com/GDPNWMSU/GDPTeamBearcats/wiki/About-the-Developers)
-***
+**About the Developers :** Developers who will be working on this project to achieve the project goals.<br />
+Here is the link to the [About the developers](https://github.com/GDPNWMSU/GDPTeamBearcats/wiki/About-the-Developers) to get more information.
+
 ## **Design:**
+**Use Cases :** A use case is list of steps that define the interactions between the roles and system to achieve the project goals. <br />
+Here is the link to the [Usecases](https://github.com/GDPNWMSU/GDPTeamBearcats/wiki/Use-Cases) page.<br/>
 
-### **Use Cases:**
-A use case is list of steps that define the interactions between the roles and system to achieve the goals. Link to our [Usecases](https://github.com/GDPNWMSU/GDPTeamBearcats/wiki/Use-Cases) <br/>
+**Functional Requirements :** These requirements  specifies the core functionality that the system should perform. <br/>
+Here is the link to the [Functional requirements List](https://github.com/GDPNWMSU/GDPTeamBearcats/wiki/Functional-Requirements-List) page. <br/>
 
-### **Functional Requirements:**
-Functional requirements are the requirements which specifies the functions that the system should perform. Link to our [Functional requirements List](https://github.com/GDPNWMSU/GDPTeamBearcats/wiki/Functional-Requirements-List) <br/>
+**Non-Functional Requirements :** The requirements that specify the criteria to judge the system (like performance,Efficiency). <br />Here is the link to our [Non functional requirements List](https://github.com/GDPNWMSU/GDPTeamBearcats/wiki/Non-functional-Requirements-List) page.<br/>
 
-### **Non-Functional Requirements:**
-The requirements that specify the criteria to judge the system. Link to our [Non functional requirements List](https://github.com/GDPNWMSU/GDPTeamBearcats/wiki/Non-functional-Requirements-List)<br/>
-### **Data Management Plan**
-Data management plan is the document that specifies about the data handled in the system.It describes how to manage data,analyze data,store data and secure data. Link to our [Data Management Plan](https://github.com/GDPNWMSU/GDPTeamBearcats/wiki/Data-Managenment-Plan)
+**Data Management Plan :** Data management plan is the document that specifies about of how the data is being handled in the system.It describes how to manage data,analyze data,store data and secure data.<br />
+Here is the link to the [Data Management Plan](https://github.com/GDPNWMSU/GDPTeamBearcats/wiki/Data-Managenment-Plan) page.
 
-### **List of proposed prototypes**
-A prototype is a sample model which is built to test and reconstructed in order to achieve desired output. [List of proposed prototypes](https://github.com/GDPNWMSU/GDPTeamBearcats/wiki/List-of-Proposed-Prototypes) <br/>
-***
+**List of Proposed Prototypes :** A prototype is a sample model which is built to test and reconstructed in order to achieve desired output.<br />Here is the link to the [List of proposed prototypes](https://github.com/GDPNWMSU/GDPTeamBearcats/wiki/List-of-Proposed-Prototypes) page. <br/>
+
 ## **Meeting Minutes:**
-
-
-### **Client Meeting Minutes:**
-Details of the client meetings are updated in client meeting minutes. Link to our [Client Meetings](https://github.com/GDPNWMSU/GDPTeamBearcats/wiki/Client-Meetings)  
+**Client Meeting Minutes :** Meeting Notes are being updated regularly in client meeting minutes.<br />
+Here is the link to the [Client Meetings](https://github.com/GDPNWMSU/GDPTeamBearcats/wiki/Client-Meetings)  
 ![Bearcats](https://github.com/GDPNWMSU/GDPTeamBearcats/blob/master/Images/bearcat.jpg)
 
