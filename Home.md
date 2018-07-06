@@ -1,5 +1,5 @@
 _Welcome to the TeamBearcats wiki!<br />_
-_This is a Graduate Directed Project - 01 project repository with team of five people._
+_This is a Graduate Directed Project - 01 project repository with the team of five people._
 
 ## **Project Information:**
 
@@ -7,27 +7,29 @@ _This is a Graduate Directed Project - 01 project repository with team of five p
 Here is the link to the [Project Charter](https://github.com/GDPNWMSU/GDPTeamBearcats/wiki/Project-Charter) page.
 
 **Problem Statement :** A problem statement is the concise description of the problem to be addressed. The problem can be understood from the problem statement and worked upon the solution for the problem.<br />
-Here is the link to the [Problem statement](https://github.com/GDPNWMSU/GDPTeamBearcats/wiki/Problem-Statement) page. <br/>
+Here is the link to the [Problem Statement](https://github.com/GDPNWMSU/GDPTeamBearcats/wiki/Problem-Statement) page. <br/>
 
 **About the Developers :** Developers who will be working on this project to achieve the project goals.<br />
-Here is the link to the [About the developers](https://github.com/GDPNWMSU/GDPTeamBearcats/wiki/About-the-Developers) to get more information.
+Here is the link to the [About the Developers](https://github.com/GDPNWMSU/GDPTeamBearcats/wiki/About-the-Developers) to get more information.
 
 ## **Design:**
-**Use Cases :** A use case is list of steps that define the interactions between the roles and system to achieve the project goals. <br />
+**Use Cases :** A use case is the list of steps that define the interactions between the roles and system to achieve the project goals. <br />
 Here is the link to the [Usecases](https://github.com/GDPNWMSU/GDPTeamBearcats/wiki/Use-Cases) page.<br/>
 
 **Functional Requirements :** These requirements  specifies the core functionality that the system should perform. <br/>
 Here is the link to the [Functional requirements List](https://github.com/GDPNWMSU/GDPTeamBearcats/wiki/Functional-Requirements-List) page. <br/>
 
-**Non-Functional Requirements :** The requirements that specify the criteria to judge the system (like performance,Efficiency). <br />Here is the link to our [Non functional requirements List](https://github.com/GDPNWMSU/GDPTeamBearcats/wiki/Non-functional-Requirements-List) page.<br/>
+**Non-Functional Requirements :** The requirements that specify the criteria to judge the system (like performance, Efficiency). <br />Here is the link to the [Non functional Requirements List](https://github.com/GDPNWMSU/GDPTeamBearcats/wiki/Non-functional-Requirements-List) page.<br/>
 
-**Data Management Plan :** Data management plan is the document that specifies about of how the data is being handled in the system.It describes how to manage data,analyze data,store data and secure data.<br />
+**Data Management Plan :** Data management plan is the document that specifies about of how the data is being handled in the system.It describes how to manage data, analyze data, store data and secure data.<br />
 Here is the link to the [Data Management Plan](https://github.com/GDPNWMSU/GDPTeamBearcats/wiki/Data-Managenment-Plan) page.
 
-**List of Proposed Prototypes :** A prototype is a sample model which is built to test and reconstructed in order to achieve desired output.<br />Here is the link to the [List of proposed prototypes](https://github.com/GDPNWMSU/GDPTeamBearcats/wiki/List-of-Proposed-Prototypes) page. <br/>
+**List of Proposed Prototypes :** A prototype is a sample model which is built to test and reconstructed in order to achieve desired output.<br />Here is the link to the [List of Proposed Prototypes](https://github.com/GDPNWMSU/GDPTeamBearcats/wiki/List-of-Proposed-Prototypes) page. <br/>
 
 ## **Meeting Minutes:**
 **Client Meeting Minutes :** Meeting Notes are being updated regularly in client meeting minutes.<br />
-Here is the link to the [Client Meetings](https://github.com/GDPNWMSU/GDPTeamBearcats/wiki/Client-Meetings)  
+Here is the link to the [Client Meetings](https://github.com/GDPNWMSU/GDPTeamBearcats/wiki/Client-Meetings) page. 
+
+
 ![Bearcats](https://github.com/GDPNWMSU/GDPTeamBearcats/blob/master/Images/bearcat.jpg)
 
