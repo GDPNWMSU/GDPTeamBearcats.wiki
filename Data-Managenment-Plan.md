@@ -8,9 +8,6 @@ According to the client requirements, the main features in the application are :
 <li><i><b>Notes </b></i>: Notes_type,Note_date,Subject_of_Notes,Notes_content,Notes_author.<br />
 <li><i><b>Flags Raised and its details</b></i> : Flag_Defination{Flag_name,Flag Description,Flag_Category}.<br /></ul>
 
-<h3>ER Diagram</h3> 
-![ER-Diagram](!(https://github.com/GDPNWMSU/GDPTeamBearcats/blob/master/Images/GDP-Er%20diagram%20-%20Page%201%20(1).jpeg))
-
 <h3>Initial plans to secure your data, including access restriction, encryption </h3>
 <ul><li>For the storing the passwords in the encrypted format we are using MD5 algorithm.<br />
 <li>Database that we are planning to use is MYSQL.<br />
@@ -24,3 +21,7 @@ According to the client requirements, the main features in the application are :
 <li> The data is confidential and users with valid accounts can be able to access this data based on their predefined roles.
 <li> Users within the organization can access the data and cannot be shared with any external organizations.
 <li> As the data contains confidential information, re-use and redistribution of this data sets is not allowed and access to the database is not provided to any external agencies. 
+
+<h2>ER Diagram</h2>
+ 
+![](https://github.com/GDPNWMSU/GDPTeamBearcats/blob/master/Images/GDP-Er%20diagram%20-%20Page%201%20(1).jpeg)
