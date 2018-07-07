@@ -24,10 +24,11 @@ Here is the link to the [Functional requirements List](https://github.com/GDPNWM
 **Data Management Plan :** Data management plan is the document that specifies about of how the data is being handled in the system.It describes how to manage data, analyze data, store data and secure data.<br />
 Here is the link to the [Data Management Plan](https://github.com/GDPNWMSU/GDPTeamBearcats/wiki/Data-Managenment-Plan) page.
 
-**List of Proposed Prototypes :** A prototype is a sample model which is built to test and reconstructed in order to achieve desired output.<br />Here is the link to the [List of Proposed Prototypes](https://github.com/GDPNWMSU/GDPTeamBearcats/wiki/List-of-Proposed-Prototypes) page. <br/>
-
 **Proposed Prototypes :** Some prototypes are designed to know of how the website might look.<br />
 Here is the link to the [Proposed Prototypes](https://github.com/GDPNWMSU/GDPTeamBearcats/wiki/Proposed-Prototypes) page.
+
+**List of Functional Proposed Prototypes :** A prototype is a sample model which is built to test and reconstructed in order to achieve desired output.<br />Here is the link to the [List of Proposed Prototypes](https://github.com/GDPNWMSU/GDPTeamBearcats/wiki/List-of-Proposed-Prototypes) page. <br/>
+
 
 ## **Meeting Minutes:**
 **Client Meeting Minutes :** Meeting Notes are being updated regularly in client meeting minutes.<br />
