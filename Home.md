@@ -29,6 +29,9 @@ Here is the link to the [Proposed Prototypes](https://github.com/GDPNWMSU/GDPTea
 
 **List of Functional Proposed Prototypes :** A prototype is a sample model which is built to test and reconstructed in order to achieve desired output.<br />Here is the link to the [List of Proposed Prototypes](https://github.com/GDPNWMSU/GDPTeamBearcats/wiki/List-of-Proposed-Prototypes) page. <br/>
 
+## **Developnment:**
+
+
 
 ## **Meeting Minutes:**
 **Client Meeting Minutes :** Meeting Notes are being updated regularly in client meeting minutes.<br />
