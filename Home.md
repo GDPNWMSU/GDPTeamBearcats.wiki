@@ -31,15 +31,12 @@ Here is the link to the [Proposed Prototypes](https://github.com/GDPNWMSU/GDPTea
 
 **Developnment:** 
 This displays the instructions and source code and of the project.<br />
-Here the link to the [Developnment](https://github.com/GDPNWMSU/GDPTeamBearcats/tree/master/src/GDP-Node) of the project.
+Here the link to the [Development](https://github.com/GDPNWMSU/GDPTeamBearcats/tree/master/src/GDP-Node) of the project.
 
 
 ## **Meeting Minutes:**
 **Client Meeting Minutes :** Meeting Notes are being updated regularly in client meeting minutes.<br />
 Here is the link to the [Client Meetings](https://github.com/GDPNWMSU/GDPTeamBearcats/wiki/Client-Meetings) page. 
-
-
-
 
 
 ![Bearcats](https://github.com/GDPNWMSU/GDPTeamBearcats/blob/master/Images/bearcat.jpg)
