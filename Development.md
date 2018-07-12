@@ -10,9 +10,22 @@
 
 **Specific Tasks:**
 
-* Srikar has to implement the functionality of the generating reports based on the filters chosen by the User/Admin.
-* Pravalika has to design the UI pages of the User and Admin.
-* Aditya will have to do the validation of the input fields entered by the user and check the routing of web pages.
-* Phanivardhan has to work on the creation of the summary reports of the flags/Kudos raised. 
-* Sangeetha has to check whether the input fields and reports are stored in the database and whether they are generating proper reports or not.
+* Srikar will implement the functionality of the generating reports based on the filters chosen by the User/Admin.
+* Pravalika will design the UI pages of the User and Admin.
+* Aditya will do the validation of the input fields entered by the user and check the routing of web pages.
+* Phanivardhan will work on the creation of the summary reports of the flags/Kudos raised. 
+* Sangeetha will check whether the input fields and reports are stored in the database and whether they are generating proper reports or not.
+
+**Description to verify that tasks are completed:**
+
+* Write a unit test case for checking the functionality of reports.
+* Write a unit test case for checking the design of UI pages.
+* Write a unit test case validating input fields.
+* Write a unit test case for checking the creation of reports.
+* Check the database whether the reports are stored by testing manually.
+
+*Potential Roadblocks:**
+
+* Should be compatable for all devices and browsers.
+* Imported data should match the user uploaded data.
 
