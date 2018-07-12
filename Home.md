@@ -31,7 +31,7 @@ Here is the link to the [Proposed Prototypes](https://github.com/GDPNWMSU/GDPTea
 
 **Developnment:** 
 This displays the instructions and source code and of the project.<br />
-Here the link to the [Development](https://github.com/GDPNWMSU/GDPTeamBearcats/tree/master/src/GDP-Node) of the project.
+Here the link to the [Development](https://github.com/GDPNWMSU/GDPTeamBearcats/wiki/Development) of the project.
 
 
 ## **Meeting Minutes:**
