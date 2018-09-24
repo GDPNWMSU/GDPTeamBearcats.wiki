@@ -68,14 +68,31 @@ We have sent a mail to the client to get information on expected output report d
 * Discussed more in detail regarding sample report
 * Our client forgot to send one of the reports so after asking they have forwarded to us. 
 
+**<b>Agenda:**
+* Gathering of the requirements and sample reports from client.<br/>
 
-<h3>Meeting Minutes</h3>
-<ul><li><b>Title:</b>Generating Reports<br/>
-<li><b>Date:</b> 7/2/2018<br/>
-<li><b>Location:</b> B.D.Owens Library<br/>
-<li><b>Members attended:</b>Raja Srikar Karthik Chinta, Aditya Jytohiswaroop Malireddy, PhaniVardhan Gurram, Pravalika Kawali, Sangeetha Detne, Leslie Chandler.<br/>
-<li><b>Duration:</b>1:30 PM-3:00 PM<br/>
-<li><b>Agenda:</b> Gathering of the requirements and sample reports from client <br/>
-<li><b>Discussion and conclusion:</b><br/>
-The client gave description about the columns that should be generated in the output reports.<br/></ul>
-The client showed the sample reports and explained about the problems faced while pulling the data from different report and is expecting a summarized report with grouped data in the reports  .<br/>
+**<b>Discussion and conclusion:**
+* The client gave description about the columns that should be generated in the output reports.
+* The client showed the sample reports and explained about the problems faced while pulling the data from different report and is expecting a summarized report with grouped data in the reports  .<br/>
+<hr />
+
+<h3>Team Meeting-4</h3>
+
+We have sent a mail to the client to get information on expected output report data to work on the project.<br/>
+
+**Date:** 09/10/2018, 1:00 PM-2:00 PM<br/> 
+
+**Place:** B.D.Owens Library<br/>
+
+**Members going to attend:** Raja Srikar Karthik Chinta, Pravalika Kawali, Sangeetha Detne, Leslie Chandler.
+
+**About:<br/>**
+* Requested for more sample summarized reports to get an idea of how to develop the application.
+* Discussed more in detail regarding sample report(like implementing of filters)?
+* What are the different roles that our clients needs in the application?
+
+**<b>Discussion and conclusion:**
+* Requested our client to send us different sample summarized reports to be generated.She mentioned to get back to us with 2-3 days.
+* Our client might interact with other staff members for more ideas for what type of reports they might need.<br/></ul>
+
+
