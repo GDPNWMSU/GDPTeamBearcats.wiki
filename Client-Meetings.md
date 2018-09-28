@@ -95,4 +95,6 @@ We have sent a mail to the client to get information on expected output report d
 * Requested our client to send us different sample summarized reports to be generated.She mentioned to get back to us with 2-3 days.
 * Our client might interact with other staff members for more ideas for what type of reports they might need.<br/></ul>
 
-
+**Follow-up Details:<br>**
+* We got response from our client but she has sent us other copy of activity report. Later we have requested for expected output reports to proceed further in our application. 
+* Awaiting response from client.
