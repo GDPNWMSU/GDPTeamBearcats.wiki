@@ -97,4 +97,4 @@ We have sent a mail to the client to get information on expected output report d
 
 **Follow-up Details:<br>**
 * We got response from our client but she has sent us other copy of activity report. Later we have requested for expected output reports to proceed further in our application. 
-* Awaiting response from client.
+* We have received output ideas document from client where document consists of sample notes report, meeting report, flag report and user report.  
