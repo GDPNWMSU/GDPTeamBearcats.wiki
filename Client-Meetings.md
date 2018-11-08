@@ -98,3 +98,30 @@ We have sent a mail to the client to get information on expected output report d
 **Follow-up Details:<br>**
 * We got response from our client but she has sent us other copy of activity report. Later we have requested for expected output reports to proceed further in our application. 
 * We have received output ideas document from client where document consists of sample notes report, meeting report, flag report and user report.  
+
+<hr />
+
+<h3>Team Meeting-5</h3>
+
+We have sent an email to the client to get the department’s list for the add users page..<br/>
+
+**Date:** 10/31/2018, 3:00 PM-4:00 PM<br/> 
+
+**Place:** B.D.Owens Library<br/>
+
+**Members going to attend:** Raja Srikar Karthik Chinta, Pravalika Kawali, Phanivardhan Gurram, Leslie Chandler.
+
+**About:<br/>**
+* Discussed about the privileges for admin and users.
+* What are the different departments that our client’s need in the ‘Add Users’ page?
+
+**<b>Discussion and conclusion:**
+* Requested our client to send us the ‘Department’ list to add in ‘Add Users’ page.
+* Our client raised one behavior; a detailed description of the flag should be displayed<br/>
+* Client requested for total number of flags to be displayed in the report instead of subtracting the closed flags from total flags<br/>
+* Discussed about the limitations of the user and admin.<br/></ul>
+
+**Follow-up Details:<br>**
+* We requested for a ‘Department’ list details but we did not receive it yet. We are expecting to receive the list in this week. <br/>
+* Awaiting response from client.  <br/>
+
