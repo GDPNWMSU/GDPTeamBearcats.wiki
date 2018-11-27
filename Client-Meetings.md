@@ -125,3 +125,29 @@ We have sent an email to the client to get the department’s list for the add u
 * We requested for a ‘Department’ list details but we did not receive it yet. We are expecting to receive the list in this week. <br/>
 * Awaiting response from client.  <br/>
 
+<hr />
+
+<h3>Team Meeting-6</h3>
+
+**Date:** 11/19/2018, 3:00 PM-4:00 PM<br/> 
+
+**Place:** B.D.Owens Library<br/>
+
+**Members going to attend:** Raja Srikar Karthik Chinta, Pravalika Kawali,Sangeetha Detne, Leslie Chandler.
+
+**About:<br/>**
+* Discussed about the application deployment and recommend to have the paid version. 
+* Mentioned the requirements needed for database and maintenance of the server.
+
+**<b>Discussion and conclusion:**
+* Team has generated reports and compared it with the client reports and verified whether the outcome is same or not.
+* In appointments reports ,the generated reports should not include the appointments that are scheduled in future. <br/>
+* Client requested for total number of flags to be displayed in the report instead of subtracting the closed flags from total flags.<br/>
+* Client has sent a mail to the Tim who takes cares of the application deployment and Srikar is connected to this mail.</ul>
+
+**Follow-up Details:<br>**
+* Client will get back to us after discussing with the starfish application team whether they subtracted the closed flags  from total flags or not. <br/>
+* Awaiting response from client.  <br/>
+
+
+
